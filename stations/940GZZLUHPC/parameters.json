@@ -1,0 +1,420 @@
+{
+ "units": "metres and degrees",
+ "parameters": {
+  "station": {
+   "name": {
+    "value": "Hyde Park Corner",
+    "status": "inferred",
+    "basis": "Station name text, TfL station list"
+   },
+   "street_level": {
+    "value": 16.0,
+    "status": "inferred",
+    "basis": "TfL level table gives 16 outside the station; two Environment Agency 1 m surveys (2017-2018, 2020) give 16.0 to 16.2 at the TfL station point. Earlier model 16.0"
+   }
+  },
+  "levels": {
+   "street": {
+    "value": 16.0,
+    "status": "inferred",
+    "basis": "Same as station.street_level"
+   },
+   "piccadilly_rail": {
+    "value": -11.1,
+    "status": "inferred",
+    "basis": "TfL level table 88.9 minus 100, both directions; single source. Earlier model -2.55 eastbound and 2.93 westbound"
+   }
+  },
+  "track": {
+   "gauge": {
+    "value": 1.435,
+    "status": "inferred",
+    "basis": "Standard gauge 1.435 m between inner rail faces, used by the London Underground. The earlier model measured between rail centres"
+   },
+   "rail_height": {
+    "value": 0.145,
+    "status": "inferred",
+    "basis": "Common height of 95 lb bullhead rail, about 145 mm, for the deep platforms"
+   },
+   "positive_offset": {
+    "value": 0.406,
+    "status": "inferred",
+    "basis": "Positive rail centre to inner running rail face, about 16 in; within 6 mm of the earlier model"
+   },
+   "positive_top": {
+    "value": 0.076,
+    "status": "inferred",
+    "basis": "About 3 in above the running rail; earlier model 0.075"
+   },
+   "negative_top": {
+    "value": 0.038,
+    "status": "inferred",
+    "basis": "About 1.5 in above the running rail; earlier model 0.038"
+   },
+   "conductor_width": {
+    "value": 0.08,
+    "status": "inferred",
+    "basis": "Earlier model 0.08"
+   },
+   "insulator_pitch_deep": {
+    "value": 2.8,
+    "status": "inferred",
+    "basis": "Insulator spacing from the earlier model"
+   },
+   "sleeper_pitch_deep": {
+    "value": 0.7,
+    "status": "inferred",
+    "basis": "Earlier model 0.70"
+   }
+  },
+  "deep": {
+   "platform_length": {
+    "value": 108,
+    "status": "inferred",
+    "basis": "Earlier model 108; a six-car 1973 stock train is 106.8 long"
+   },
+   "edge_y": {
+    "value": 1.42,
+    "status": "inferred",
+    "basis": "Platform edge to track centre, earlier model"
+   },
+   "floor_z": {
+    "value": 0.75,
+    "status": "inferred",
+    "basis": "Platform above rail, earlier model"
+   },
+   "tunnel_radius": {
+    "value": 3.25,
+    "status": "inferred",
+    "basis": "Platform tunnel inner radius, earlier model; early deep platform tunnels were commonly about 21 ft 2.5 in across (radius 3.23)"
+   },
+   "tunnel_cy": {
+    "value": 1.2,
+    "status": "inferred",
+    "basis": "Lateral position of the tunnel centre, earlier model"
+   },
+   "tunnel_cz": {
+    "value": 1.9,
+    "status": "inferred",
+    "basis": "Height of the tunnel centre, earlier model"
+   },
+   "tunnel_overrun": {
+    "value": 3,
+    "status": "inferred",
+    "basis": "Platform end to end wall, earlier model 57-54"
+   },
+   "running_radius": {
+    "value": 1.8,
+    "status": "inferred",
+    "basis": "Running tunnel inner radius, earlier model; early running tunnels were commonly about 11 ft 8.25 in across (radius 1.78)"
+   },
+   "running_cz": {
+    "value": 1.45,
+    "status": "inferred",
+    "basis": "Earlier model"
+   },
+   "running_length": {
+    "value": 7,
+    "status": "illustrative",
+    "basis": "Only a short length is modelled beyond the end wall, earlier model"
+   },
+   "ring_pitch": {
+    "value": 0.508,
+    "status": "inferred",
+    "basis": "One cast iron lining ring is about 20 in wide; the earlier model used 1.2 at the mouths only"
+   },
+   "tile_course": {
+    "value": 0.152,
+    "status": "illustrative",
+    "basis": "One tile course is about 6 in high"
+   },
+   "tile_length": {
+    "value": 0.46,
+    "status": "illustrative",
+    "basis": "Running bond; real tiles are shorter, lengthened here to save triangles. The earlier model used a texture"
+   },
+   "passages_x": {
+    "value": [
+     -18,
+     28
+    ],
+    "status": "illustrative",
+    "basis": "Passage centres. -28 and 18 in the earlier model become 28 and -18 because the platforms are turned, so the real position is unchanged"
+   },
+   "passage_width": {
+    "value": 2.4,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "passage_end_y": {
+    "value": 4.642,
+    "status": "inferred",
+    "basis": "Wall thickness between platform tunnels and the middle hall: the tracks are 15.36 m apart and just over 6 m remains between the tunnels, so each passage is an opening. The earlier model used 11 m"
+   },
+   "name_pitch": {
+    "value": 24,
+    "status": "illustrative",
+    "basis": "Name sign spacing, earlier model"
+   },
+   "benches_x": {
+    "value": [
+     44,
+     22,
+     0,
+     -23.5,
+     -44
+    ],
+    "status": "illustrative",
+    "basis": "Pairs of benches, mirrored from the earlier model"
+   },
+   "light_pitch": {
+    "value": 2.38,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "cable_bracket_pitch": {
+    "value": 1.524,
+    "status": "illustrative",
+    "basis": "One bracket per three rings"
+   },
+   "cables": {
+    "value": 5,
+    "status": "illustrative",
+    "basis": "Cable count on the track-side wall; the earlier model had 3 at the mouths only"
+   },
+   "mirror": {
+    "value": true,
+    "status": "inferred",
+    "basis": "The platforms are turned by 180 degrees, so openings, signs, benches and advertisements are mirrored"
+   }
+  },
+  "platform_edge": {
+   "coping": {
+    "value": 0.3,
+    "status": "inferred",
+    "basis": "Coping width, earlier model"
+   },
+   "coping_unit": {
+    "value": 0.9,
+    "status": "illustrative",
+    "basis": "Length of one coping block; a single strip in the earlier model"
+   },
+   "tactile": {
+    "value": 0.4,
+    "status": "inferred",
+    "basis": "Tactile block width 400 mm, earlier model"
+   },
+   "blister_pitch": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "About 67 mm in reality; enlarged to 100 mm with square studs to save triangles. The earlier model used a texture"
+   },
+   "yellow_line": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "Yellow line width; no separate line in the earlier model"
+   },
+   "gap_text_pitch": {
+    "value": 12,
+    "status": "illustrative",
+    "basis": "Spacing of the MIND THE GAP text"
+   },
+   "gap_text_cap": {
+    "value": 0.13,
+    "status": "illustrative",
+    "basis": "Letter height"
+   }
+  },
+  "rail_guard": {
+   "post_d": {
+    "value": 0.06,
+    "status": "inferred",
+    "basis": "End railing post diameter, matches the earlier model"
+   },
+   "rail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Rail diameter, matches the earlier model"
+   },
+   "height": {
+    "value": 1.1,
+    "status": "inferred",
+    "basis": "Matches the earlier model"
+   },
+   "mid": {
+    "value": 0.5,
+    "status": "inferred",
+    "basis": "Middle rail height, matches the earlier model"
+   },
+   "pitch": {
+    "value": 0.64,
+    "status": "inferred",
+    "basis": "Post spacing, matches the earlier model"
+   },
+   "handrail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Stair and footbridge handrail diameter, matches the earlier model"
+   }
+  },
+  "tile_ring": {
+   "on": {
+    "value": true,
+    "status": "inferred",
+    "basis": "One 2008 photograph shows dark brown rings on the vault"
+   },
+   "color": {
+    "value": "#4a2a26",
+    "status": "inferred",
+    "basis": "Dark brown: one 2008 photograph and the diamondgeezer blog, which describes brown with yellow. Exact shade illustrative"
+   },
+   "pitch": {
+    "value": 3.4,
+    "status": "illustrative",
+    "basis": "No source for the spacing"
+   },
+   "width": {
+    "value": 0.304,
+    "status": "illustrative",
+    "basis": "No source for the width; widened by 4 mm so it does not coincide with a lining joint"
+   }
+  },
+  "link": {
+   "axis_y": {
+    "value": 7.68225,
+    "status": "inferred",
+    "basis": "Midpoint of the two tracks, 15.3645 m apart (earlier model, within 0.01 m of OpenStreetMap)"
+   },
+   "half_width": {
+    "value": 2.92,
+    "status": "illustrative",
+    "basis": "Half width of the hall. The platform tunnels leave 6.46 m between them, less the wall thickness"
+   },
+   "wall_height": {
+    "value": 3.2,
+    "status": "illustrative",
+    "basis": "Height of the straight hall walls, above the 3.0 m passage openings"
+   },
+   "vault_rise": {
+    "value": 0.55,
+    "status": "illustrative",
+    "basis": "Further rise of the shallow hall vault"
+   },
+   "west_end": {
+    "value": -30.5,
+    "status": "illustrative",
+    "basis": "West end of the hall, just past the westernmost opening"
+   },
+   "escalator_start": {
+    "value": 62,
+    "status": "inferred",
+    "basis": "Distance of the escalator foot east of the platform centre. It faces east because the TfL station point lies 144 m east of the platform centre and 3 m from the midline of the tracks. 62 is worked back so that the shaft and ticket hall stay below ground (Environment Agency data) and the exit meets the street at 16.0"
+   },
+   "escalator_rise": {
+    "value": 21.79,
+    "status": "inferred",
+    "basis": "CULG escalator table, davros.myzen.co.uk/rail/culg/vertical.html, viewed 2026-12-23: Hyde Park Corner escalators 1 and 3 and fixed stair 2, rise 21.79 m"
+   },
+   "escalator_steps": {
+    "value": 94,
+    "status": "inferred",
+    "basis": "Computed from the rise at 30 degrees, riser 0.232"
+   },
+   "step_run": {
+    "value": 0.4015,
+    "status": "inferred",
+    "basis": "Escalator treads are commonly about 0.40 deep"
+   },
+   "lane_offset": {
+    "value": 1.75,
+    "status": "illustrative",
+    "basis": "Escalator centres to shaft centreline"
+   },
+   "lane_width": {
+    "value": 1.0,
+    "status": "inferred",
+    "basis": "Escalator steps are commonly 1 m wide"
+   },
+   "stair_width": {
+    "value": 1.7,
+    "status": "illustrative",
+    "basis": "Width of the fixed stair in the middle"
+   },
+   "stair_risers": {
+    "value": 132,
+    "status": "illustrative",
+    "basis": "Fixed stair step count, riser 0.165; no landing modelled"
+   },
+   "shaft_spring": {
+    "value": 2.35,
+    "status": "illustrative",
+    "basis": "Height of the straight shaft walls"
+   },
+   "shaft_rise": {
+    "value": 0.5,
+    "status": "illustrative",
+    "basis": "Further rise of the shaft vault, 2.85 in total; the top of the shaft stays below the street"
+   },
+   "hall_half": {
+    "value": 6,
+    "status": "illustrative",
+    "basis": "Half width of the ticket hall"
+   },
+   "hall_length": {
+    "value": 18,
+    "status": "illustrative",
+    "basis": "Ticket hall length"
+   },
+   "hall_height": {
+    "value": 3.0,
+    "status": "illustrative",
+    "basis": "Ticket hall headroom; the roof slab is 0.5 to 1 m below the street"
+   },
+   "gate_at": {
+    "value": 8.6,
+    "status": "illustrative",
+    "basis": "Distance from gates to escalator head"
+   },
+   "gate_lanes": {
+    "value": 8,
+    "status": "illustrative",
+    "basis": "Number of gate aisles"
+   },
+   "gate_pitch": {
+    "value": 0.8,
+    "status": "illustrative",
+    "basis": "Gate aisle spacing, as at South Kensington"
+   },
+   "subway_length": {
+    "value": 3,
+    "status": "illustrative",
+    "basis": "Short passage from ticket hall to street stairs"
+   },
+   "subway_height": {
+    "value": 2.6,
+    "status": "illustrative",
+    "basis": "Passage headroom"
+   },
+   "street_half": {
+    "value": 2,
+    "status": "illustrative",
+    "basis": "Half width of the street stairs"
+   },
+   "street_risers": {
+    "value": 28,
+    "status": "inferred",
+    "basis": "Step count from the 4.56 m rise between ticket hall and street, riser 0.163"
+   },
+   "street_tread": {
+    "value": 0.3,
+    "status": "illustrative",
+    "basis": "Tread depth"
+   },
+   "street_landing": {
+    "value": 1.5,
+    "status": "illustrative",
+    "basis": "Landing length"
+   }
+  }
+ }
+}

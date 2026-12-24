@@ -1,0 +1,118 @@
+{
+ "id": "940GZZLUSKS",
+ "name": "South Kensington",
+ "lines": [
+  "Piccadilly",
+  "District",
+  "Circle"
+ ],
+ "origin_latlon": [
+  51.506427,
+  -0.200473
+ ],
+ "platforms": [
+  {
+   "id": "940GZZLUSKS_eastbound",
+   "scene": "eastbound",
+   "origin_enu_m": [
+    1869.9367,
+    -1378.3287,
+    -10.9
+   ],
+   "heading_rad": 3.0454596756198717,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUSKS_westbound",
+   "scene": "westbound",
+   "origin_enu_m": [
+    1869.7659,
+    -1382.8733,
+    -16.5
+   ],
+   "heading_rad": 3.045459675619872,
+   "travel": "+x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUSKS_ss_westbound",
+   "scene": "ss_westbound",
+   "origin_enu_m": [
+    1904.1461,
+    -1380.1605,
+    0
+   ],
+   "heading_rad": 6.209145951088905,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUSKS_ss_eastbound",
+   "scene": "ss_eastbound",
+   "origin_enu_m": [
+    1905.2689,
+    -1365.0245,
+    0
+   ],
+   "heading_rad": 3.067553297499112,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "eastbound",
+   "title": "Eastbound platform, Piccadilly line",
+   "file": "scenes/eastbound.js",
+   "placed_by": "940GZZLUSKS_eastbound",
+   "bytes": 1512271
+  },
+  {
+   "id": "westbound",
+   "title": "Westbound platform, Piccadilly line",
+   "file": "scenes/westbound.js",
+   "placed_by": "940GZZLUSKS_westbound",
+   "bytes": 1514379
+  },
+  {
+   "id": "ss_westbound",
+   "title": "Westbound platform, Circle and District lines (south side of the island)",
+   "file": "scenes/ss_westbound.js",
+   "placed_by": "940GZZLUSKS_ss_westbound",
+   "bytes": 756397
+  },
+  {
+   "id": "ss_eastbound",
+   "title": "Eastbound platform, Circle and District lines (north side of the island)",
+   "file": "scenes/ss_eastbound.js",
+   "placed_by": "940GZZLUSKS_ss_eastbound",
+   "bytes": 726724
+  },
+  {
+   "id": "link_deep",
+   "title": "Deep platforms to street",
+   "file": "scenes/link_deep.js",
+   "placed_by": "940GZZLUSKS_eastbound",
+   "bytes": 776208
+  },
+  {
+   "id": "link_shallow",
+   "title": "Sub-surface platforms to street",
+   "file": "scenes/link_shallow.js",
+   "placed_by": "940GZZLUSKS_ss_westbound",
+   "bytes": 95066
+  },
+  {
+   "id": "street",
+   "title": "Street entrance",
+   "file": "scenes/street.js",
+   "placed_by": "940GZZLUSKS_eastbound",
+   "bytes": 88790
+  }
+ ]
+}

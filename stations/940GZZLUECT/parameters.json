@@ -1,0 +1,1453 @@
+{
+ "units": "metres and degrees",
+ "parameters": {
+  "station": {
+   "name": {
+    "value": "Earl's Court",
+    "status": "inferred",
+    "basis": "Station name text, TfL station list"
+   },
+   "street_level": {
+    "value": 8.55,
+    "status": "inferred",
+    "basis": "Same as levels.street"
+   }
+  },
+  "levels": {
+   "district_rail": {
+    "value": 2.2,
+    "status": "inferred",
+    "basis": "Used for all four District line tracks, level. TfL level table (FOI-0493-2223) 102.2 minus 100. Median ballast in the open section west of the train shed is 2.07 to 2.17 in two surveys, 2.27 to 2.37 with 0.2 m added. Earlier model 4.92"
+   },
+   "platform": {
+    "value": 3.15,
+    "status": "inferred",
+    "basis": "District line platforms 0.95 above rail, height difference from the earlier model"
+   },
+   "street": {
+    "value": 8.55,
+    "status": "inferred",
+    "basis": "Pavement at the Earl's Court Road entrance. Two ground surveys give 8.33 to 8.56 for x=93 to 103 and 8.55 to 8.58 at the door. Earlier model 8.43"
+   },
+   "piccadilly_rail": {
+    "value": -12.6,
+    "status": "inferred",
+    "basis": "TfL level table 87.4 minus 100, both directions; single source. Earlier model -15.23"
+   },
+   "hall": {
+    "value": 7.35,
+    "status": "inferred",
+    "basis": "Concourse floor. londondrum.com gives 28 steps (westbound) and 27 (eastbound) from platform to concourse and 8 from concourse to street; platform 3.15 to street 8.55 is 36 steps of 0.15. Earlier model 9.30"
+   },
+   "road": {
+    "value": 8.47,
+    "status": "inferred",
+    "basis": "Earl's Court Road carriageway. Median 8.44 to 8.48 for x=96 to 101 in two ground surveys"
+   }
+  },
+  "track": {
+   "gauge": {
+    "value": 1.435,
+    "status": "inferred",
+    "basis": "Standard gauge 1.435 m between inner rail faces, used by the London Underground. The earlier model measured between rail centres"
+   },
+   "rail_height": {
+    "value": 0.145,
+    "status": "inferred",
+    "basis": "Common height of 95 lb bullhead rail, about 145 mm, for the deep platforms"
+   },
+   "positive_offset": {
+    "value": 0.406,
+    "status": "inferred",
+    "basis": "Positive rail centre to inner running rail face, about 16 in; within 6 mm of the earlier model"
+   },
+   "positive_top": {
+    "value": 0.076,
+    "status": "inferred",
+    "basis": "About 3 in above the running rail; earlier model 0.075"
+   },
+   "negative_top": {
+    "value": 0.038,
+    "status": "inferred",
+    "basis": "About 1.5 in above the running rail; earlier model 0.038"
+   },
+   "conductor_width": {
+    "value": 0.08,
+    "status": "inferred",
+    "basis": "Earlier model 0.08"
+   },
+   "insulator_pitch_deep": {
+    "value": 2.8,
+    "status": "inferred",
+    "basis": "Insulator spacing from the earlier model"
+   },
+   "sleeper_pitch_deep": {
+    "value": 0.7,
+    "status": "inferred",
+    "basis": "Earlier model 0.70"
+   },
+   "rail_height_fb": {
+    "value": 0.159,
+    "status": "inferred",
+    "basis": "Common height of 113A flat-bottom rail, about 159 mm, for the sub-surface platforms; earlier model 0.160"
+   },
+   "insulator_pitch_shallow": {
+    "value": 2.25,
+    "status": "illustrative",
+    "basis": "One per three sleepers; the earlier model had no conductor rails on the sub-surface tracks"
+   },
+   "sleeper_pitch_shallow": {
+    "value": 0.75,
+    "status": "inferred",
+    "basis": "Earlier model 0.75"
+   },
+   "deep_spacing": {
+    "value": 9.8,
+    "status": "inferred",
+    "basis": "Spacing of the two deep tracks. Each moves 0.245 m outwards from the original 9.31 so that two back-to-back platforms fit, as at Gloucester Road. The placement already includes this value"
+   }
+  },
+  "platform_edge": {
+   "coping": {
+    "value": 0.3,
+    "status": "inferred",
+    "basis": "Coping width, earlier model"
+   },
+   "coping_unit": {
+    "value": 0.9,
+    "status": "illustrative",
+    "basis": "Length of one coping block; a single strip in the earlier model"
+   },
+   "tactile": {
+    "value": 0.4,
+    "status": "inferred",
+    "basis": "Tactile block width 400 mm, earlier model"
+   },
+   "blister_pitch": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "About 67 mm in reality; enlarged to 100 mm with square studs to save triangles. The earlier model used a texture"
+   },
+   "yellow_line": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "Yellow line width; no separate line in the earlier model"
+   },
+   "gap_text_pitch": {
+    "value": 12,
+    "status": "illustrative",
+    "basis": "Spacing of the MIND THE GAP text"
+   },
+   "gap_text_cap": {
+    "value": 0.13,
+    "status": "illustrative",
+    "basis": "Letter height"
+   }
+  },
+  "rail_guard": {
+   "post_d": {
+    "value": 0.06,
+    "status": "inferred",
+    "basis": "End railing post diameter, matches the earlier model"
+   },
+   "rail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Rail diameter, matches the earlier model"
+   },
+   "height": {
+    "value": 1.1,
+    "status": "inferred",
+    "basis": "Matches the earlier model"
+   },
+   "mid": {
+    "value": 0.5,
+    "status": "inferred",
+    "basis": "Middle rail height, matches the earlier model"
+   },
+   "pitch": {
+    "value": 0.64,
+    "status": "inferred",
+    "basis": "Post spacing, matches the earlier model"
+   },
+   "handrail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Stair and footbridge handrail diameter, matches the earlier model"
+   }
+  },
+  "tile_ring": {
+   "on": {
+    "value": true,
+    "status": "inferred",
+    "basis": "Three sources for the rings: the diamondgeezer blog (2013), London Transport Museum object 1996/840, whose title names lilac tiles from the Piccadilly line platform here, and two platform photographs on Wikimedia Commons. Viewed 2026-12-23"
+   },
+   "color": {
+    "value": "#74506b",
+    "status": "inferred",
+    "basis": "Dark purple-red from two platform photographs on Wikimedia Commons; shade illustrative. The blog and the museum title describe lilac; the photographs take priority"
+   },
+   "pitch": {
+    "value": 3.4,
+    "status": "illustrative",
+    "basis": "No source for the spacing"
+   },
+   "width": {
+    "value": 0.3,
+    "status": "illustrative",
+    "basis": "No source for the width"
+   }
+  },
+  "deep": {
+   "platform_length": {
+    "value": 108,
+    "status": "inferred",
+    "basis": "Earlier model 108; a six-car 1973 stock train is 106.8 long"
+   },
+   "edge_y": {
+    "value": 1.42,
+    "status": "inferred",
+    "basis": "Platform edge to track centre, earlier model"
+   },
+   "floor_z": {
+    "value": 0.75,
+    "status": "inferred",
+    "basis": "Platform above rail, earlier model"
+   },
+   "tunnel_radius": {
+    "value": 3.25,
+    "status": "inferred",
+    "basis": "Platform tunnel inner radius, earlier model; early deep platform tunnels were commonly about 21 ft 2.5 in across (radius 3.23)"
+   },
+   "tunnel_cy": {
+    "value": 1.2,
+    "status": "inferred",
+    "basis": "Lateral position of the tunnel centre, earlier model"
+   },
+   "tunnel_cz": {
+    "value": 1.9,
+    "status": "inferred",
+    "basis": "Height of the tunnel centre, earlier model"
+   },
+   "tunnel_overrun": {
+    "value": 3,
+    "status": "inferred",
+    "basis": "Platform end to end wall, earlier model 57-54"
+   },
+   "running_radius": {
+    "value": 1.8,
+    "status": "inferred",
+    "basis": "Running tunnel inner radius, earlier model; early running tunnels were commonly about 11 ft 8.25 in across (radius 1.78)"
+   },
+   "running_cz": {
+    "value": 1.45,
+    "status": "inferred",
+    "basis": "Earlier model"
+   },
+   "running_length": {
+    "value": 7,
+    "status": "illustrative",
+    "basis": "Only a short length is modelled beyond the end wall, earlier model"
+   },
+   "ring_pitch": {
+    "value": 0.508,
+    "status": "inferred",
+    "basis": "One cast iron lining ring is about 20 in wide; the earlier model used 1.2 at the mouths only"
+   },
+   "tile_course": {
+    "value": 0.152,
+    "status": "illustrative",
+    "basis": "One tile course is about 6 in high"
+   },
+   "tile_length": {
+    "value": 0.46,
+    "status": "illustrative",
+    "basis": "Running bond; real tiles are shorter, lengthened here to save triangles. The earlier model used a texture"
+   },
+   "passages_x": {
+    "value": [
+     -18,
+     28
+    ],
+    "status": "illustrative",
+    "basis": "Passage centres. -28 and 18 in the earlier model become 28 and -18 because the platforms are turned, so the real position is unchanged"
+   },
+   "passage_width": {
+    "value": 2.4,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "passage_end_y": {
+    "value": 5.23,
+    "status": "inferred",
+    "basis": "Inner end of the passages: the tracks are 9.8 m apart and only about 0.7 m remains between the platform tunnels. For reference only; the walkway width comes from side_wall and side_depth"
+   },
+   "name_pitch": {
+    "value": 24,
+    "status": "illustrative",
+    "basis": "Name sign spacing, earlier model"
+   },
+   "benches_x": {
+    "value": [
+     44,
+     20.6,
+     0,
+     -25.4,
+     -44
+    ],
+    "status": "illustrative",
+    "basis": "Pairs of benches, mirrored from the earlier model; the two near the openings avoid the projecting wall"
+   },
+   "light_pitch": {
+    "value": 2.38,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "cable_bracket_pitch": {
+    "value": 1.524,
+    "status": "illustrative",
+    "basis": "One bracket per three rings"
+   },
+   "cables": {
+    "value": 5,
+    "status": "illustrative",
+    "basis": "Cable count on the track-side wall; the earlier model had 3 at the mouths only"
+   },
+   "side_wall": {
+    "value": 0.45,
+    "status": "illustrative",
+    "basis": "Wall thickness at the passage openings; a thicker wall hides more of the narrow walkway behind it"
+   },
+   "side_depth": {
+    "value": 0.94,
+    "status": "illustrative",
+    "basis": "Clear width of the narrow walkway; any wider meets the tunnel of the other platform"
+   },
+   "lane_in": {
+    "value": 0.25,
+    "status": "illustrative",
+    "basis": "Distance of entering passengers from the near wall"
+   },
+   "lane_out": {
+    "value": 0.65,
+    "status": "illustrative",
+    "basis": "Distance of leaving passengers from the near wall, 0.4 m from those entering"
+   },
+   "mirror": {
+    "value": true,
+    "status": "inferred",
+    "basis": "The platforms are turned by 180 degrees, so openings, signs, benches and advertisements are mirrored"
+   }
+  },
+  "shed": {
+   "platform_length": {
+    "value": 124,
+    "status": "inferred",
+    "basis": "Earlier model +/-62; the OpenStreetMap platform outline runs from -70 to 63"
+   },
+   "track_length": {
+    "value": 140,
+    "status": "inferred",
+    "basis": "Earlier model +/-70"
+   },
+   "roof_x": {
+    "value": [
+     -39.5,
+     68
+    ],
+    "status": "inferred",
+    "basis": "Extent of the train shed: the covered section in OpenStreetMap runs from -39 to 68 and the station model in the London base map from -39.6 to 68"
+   },
+   "wall_faces": {
+    "value": [
+     -2.3,
+     26.45
+    ],
+    "status": "inferred",
+    "basis": "Faces of the side walls from the southern track centre of the westbound island, earlier model. The shed in the base map runs from -5.2 to 28.9, 5 m wider, but neighbouring walls in the same base map stand at -2.3 to -3.0 and leave no room"
+   },
+   "eave_z": {
+    "value": 7.2,
+    "status": "inferred",
+    "basis": "Wall top above rail; 9.4 to 9.9 above datum in the base-map station model"
+   },
+   "ridge_z": {
+    "value": 13.4,
+    "status": "inferred",
+    "basis": "Ridge above rail; 15.4 to 16.1 above datum in the base-map station model"
+   },
+   "spring_z": {
+    "value": 5.2,
+    "status": "illustrative",
+    "basis": "Arch springing above rail"
+   },
+   "crown_z": {
+    "value": 10.7,
+    "status": "illustrative",
+    "basis": "Arch crown above rail"
+   },
+   "arch_depth": {
+    "value": 0.38,
+    "status": "illustrative",
+    "basis": "Depth of the arch lattice"
+   },
+   "rib_pitch": {
+    "value": 8.9,
+    "status": "illustrative",
+    "basis": "Spacing of the arches; photographs show even spacing but give no figure"
+   },
+   "tie_pitch": {
+    "value": 2.4,
+    "status": "illustrative",
+    "basis": "Vertical strut spacing"
+   },
+   "purlin_pitch": {
+    "value": 1.75,
+    "status": "illustrative",
+    "basis": "Purlin spacing"
+   },
+   "glass": {
+    "value": [
+     0.2,
+     0.74
+    ],
+    "status": "illustrative",
+    "basis": "Glazing from 20% to 74% of the slope below the ridge, solid at both ends: photographs show solid cladding near the wall and glass in the middle"
+   },
+   "glazing_pitch": {
+    "value": 0.95,
+    "status": "illustrative",
+    "basis": "Glazing bar spacing"
+   },
+   "gable_west_z": {
+    "value": 7.6,
+    "status": "inferred",
+    "basis": "Lower edge of the west glazed gable above rail. A 2020 photograph shows glass above the footbridge balustrade and none below it, which gives 7.0 to 9.8; the northern walkway also passes underneath"
+   },
+   "gable_east_z": {
+    "value": 8.2,
+    "status": "illustrative",
+    "basis": "Lower edge of the east glazed gable above rail; the concourse is below"
+   },
+   "lamp_in": {
+    "value": 1.3,
+    "status": "illustrative",
+    "basis": "Distance of hanging lamps from the island centreline"
+   },
+   "canopy_x": {
+    "value": [
+     -60.2,
+     -40.2
+    ],
+    "status": "inferred",
+    "basis": "Flat canopies west of the train shed, seen in photographs; extent illustrative"
+   },
+   "canopy_z": {
+    "value": 4.1,
+    "status": "illustrative",
+    "basis": "Underside of the flat canopy above rail"
+   },
+   "canopy_setback": {
+    "value": 0.45,
+    "status": "illustrative",
+    "basis": "Setback of the canopy edge from the platform edge"
+   },
+   "canopy_columns_x": {
+    "value": [
+     -59.3,
+     -55.2,
+     -51.9,
+     -47.9,
+     -43.9,
+     -40.7
+    ],
+    "status": "illustrative",
+    "basis": "Flat canopy columns"
+   },
+   "names_x": {
+    "value": [
+     -57.3,
+     -36.2,
+     -14.9,
+     3.4,
+     24.2,
+     41.4
+    ],
+    "status": "illustrative",
+    "basis": "Name signs on the islands, 6 per face, 5 in the earlier model"
+   },
+   "wall_names_x": {
+    "value": [
+     -34,
+     -13,
+     8,
+     29,
+     48
+    ],
+    "status": "illustrative",
+    "basis": "Name signs on the outer walls"
+   },
+   "gantry_x": {
+    "value": [
+     -17.9,
+     29.4
+    ],
+    "status": "illustrative",
+    "basis": "Posts for light boxes and dot-matrix displays"
+   },
+   "way_out_x": {
+    "value": [
+     [
+      -41.9,
+      1
+     ],
+     [
+      -10.4,
+      1
+     ],
+     [
+      18.6,
+      1
+     ],
+     [
+      46.8,
+      1
+     ]
+    ],
+    "status": "illustrative",
+    "basis": "Illuminated exit signs: [position, exit direction], 1 is east"
+   },
+   "line_x": {
+    "value": [
+     -32.9,
+     12.2
+    ],
+    "status": "illustrative",
+    "basis": "Line direction signs"
+   },
+   "benches_x": {
+    "value": [
+     -53.6,
+     -45.9,
+     -6.9,
+     8.6,
+     14.9,
+     33.2,
+     50.2
+    ],
+    "status": "illustrative",
+    "basis": "Back-to-back benches with station name boards"
+   },
+   "boards_x": {
+    "value": [
+     -50,
+     -12.3,
+     20.4,
+     36.4,
+     44.6
+    ],
+    "status": "illustrative",
+    "basis": "Island poster boards"
+   },
+   "cameras_x": {
+    "value": [
+     -38.6,
+     -3.6,
+     26.6
+    ],
+    "status": "illustrative",
+    "basis": "Round steel camera posts"
+   },
+   "bins_x": {
+    "value": [
+     -42.7,
+     -9.2,
+     16.6,
+     31.2,
+     48.2
+    ],
+    "status": "illustrative",
+    "basis": "Litter bins"
+   },
+   "help_x": {
+    "value": -1.4,
+    "status": "illustrative",
+    "basis": "Help points"
+   },
+   "well_x": {
+    "value": [
+     -23.6,
+     -18
+    ],
+    "status": "inferred",
+    "basis": "Stair opening to the Piccadilly line on the eastbound island. In photographs it lies just east of the middle footbridge with its sign facing east; footbridge position from OpenStreetMap. Length illustrative"
+   },
+   "well_half": {
+    "value": 0.9,
+    "status": "illustrative",
+    "basis": "Half width of the stair opening"
+   },
+   "well_deep": {
+    "value": 3.2,
+    "status": "illustrative",
+    "basis": "Modelled depth; a dark panel closes the opening below"
+   },
+   "wall_white_z": {
+    "value": 3.0,
+    "status": "illustrative",
+    "basis": "Height above rail where the whitewash starts"
+   },
+   "wall_thick": {
+    "value": 0.4,
+    "status": "illustrative",
+    "basis": "Wall thickness"
+   },
+   "ads_z": {
+    "value": 4.75,
+    "status": "illustrative",
+    "basis": "Centre of large advertisements above rail"
+   },
+   "low_wall": {
+    "value": 0.7,
+    "status": "illustrative",
+    "basis": "Top of the low walls outside the train shed, above rail"
+   },
+   "portal_top": {
+    "value": 4.79,
+    "status": "illustrative",
+    "basis": "Top of the east tunnel mouth wall above rail; the concourse slab is directly above"
+   },
+   "end_gap": {
+    "value": [
+     1.12,
+     1.33
+    ],
+    "status": "illustrative",
+    "basis": "Platform end railings break either side of the stairs: [west end, east end] from the island centreline"
+   },
+   "bank_south": {
+    "value": {
+     "x0": -70,
+     "y0": -4.7,
+     "parts": [
+      [
+       -70,
+       -56,
+       1
+      ],
+      [
+       -56,
+       -39,
+       0
+      ]
+     ],
+     "z": [
+      [
+       0.89,
+       0.79,
+       0.69,
+       0.7,
+       0.72,
+       0.76,
+       0.8,
+       0.88,
+       0.96,
+       1.02,
+       1.08,
+       1.19,
+       1.3,
+       1.31,
+       1.31,
+       1.43,
+       1.55,
+       1.61,
+       1.68,
+       1.76,
+       1.84,
+       1.96,
+       2.08,
+       2.15,
+       2.21,
+       2.25,
+       2.28,
+       2.18,
+       2.08,
+       2.08,
+       2.08,
+       2.08
+      ],
+      [
+       0.39,
+       0.29,
+       0.19,
+       0.2,
+       0.2,
+       0.18,
+       0.17,
+       0.23,
+       0.3,
+       0.33,
+       0.37,
+       0.4,
+       0.43,
+       0.49,
+       0.55,
+       0.69,
+       0.83,
+       0.85,
+       0.88,
+       0.99,
+       1.1,
+       1.25,
+       1.4,
+       1.5,
+       1.61,
+       1.58,
+       1.56,
+       1.52,
+       1.47,
+       1.42,
+       1.38,
+       1.38
+      ],
+      [
+       0.09,
+       0.04,
+       -0.01,
+       -0.01,
+       -0.02,
+       -0.02,
+       -0.02,
+       0.01,
+       0.04,
+       0.04,
+       0.03,
+       0.01,
+       -0.0,
+       0.01,
+       0.03,
+       0.03,
+       0.03,
+       0.04,
+       0.05,
+       0.08,
+       0.12,
+       0.15,
+       0.17,
+       0.32,
+       0.47,
+       0.47,
+       0.48,
+       0.43,
+       0.38,
+       0.52,
+       0.65,
+       0.65
+      ]
+     ],
+     "why": "Environment Agency 1 m ground data, 2017-2018 and 2020: median every 2 m, mean of both surveys; a surface only. Stops short of the neighbouring buildings to the south (base-map building_442 and 437)"
+    },
+    "status": "inferred",
+    "basis": "Southern bank west of the train shed: rows at -4.7, -3.7 and -2.7 m from the track, one value per metre from x=-70, height above rail"
+   },
+   "bank_north": {
+    "value": {
+     "x0": -70,
+     "y0": 26.85,
+     "parts": [
+      [
+       -70,
+       -39,
+       0
+      ]
+     ],
+     "z": [
+      [
+       1.08,
+       1.1,
+       1.12,
+       1.01,
+       0.89,
+       0.88,
+       0.87,
+       0.85,
+       0.84,
+       0.76,
+       0.69,
+       0.76,
+       0.83,
+       0.91,
+       0.98,
+       0.92,
+       0.86,
+       0.86,
+       0.87,
+       0.87,
+       0.87,
+       0.83,
+       0.79,
+       0.88,
+       0.97,
+       1.06,
+       1.16,
+       1.19,
+       1.22,
+       1.33,
+       1.45,
+       1.45
+      ],
+      [
+       1.8,
+       1.73,
+       1.65,
+       1.62,
+       1.59,
+       1.61,
+       1.64,
+       1.62,
+       1.6,
+       1.59,
+       1.58,
+       1.6,
+       1.61,
+       1.58,
+       1.55,
+       1.48,
+       1.4,
+       1.47,
+       1.54,
+       1.52,
+       1.5,
+       1.57,
+       1.65,
+       1.66,
+       1.67,
+       1.65,
+       1.64,
+       1.7,
+       1.76,
+       1.88,
+       2.01,
+       2.01
+      ],
+      [
+       2.27,
+       2.22,
+       2.17,
+       2.29,
+       2.41,
+       2.29,
+       2.17,
+       2.18,
+       2.19,
+       2.2,
+       2.21,
+       2.18,
+       2.15,
+       2.08,
+       2.01,
+       2.11,
+       2.21,
+       2.12,
+       2.03,
+       2.05,
+       2.08,
+       2.08,
+       2.07,
+       2.06,
+       2.05,
+       2.08,
+       2.1,
+       2.17,
+       2.23,
+       2.34,
+       2.46,
+       2.46
+      ],
+      [
+       3.14,
+       3.2,
+       3.26,
+       3.33,
+       3.4,
+       3.33,
+       3.27,
+       3.25,
+       3.22,
+       3.16,
+       3.09,
+       3.21,
+       3.33,
+       3.54,
+       3.76,
+       3.81,
+       3.87,
+       3.56,
+       3.26,
+       3.32,
+       3.38,
+       3.37,
+       3.35,
+       3.1,
+       2.85,
+       2.84,
+       2.84,
+       2.88,
+       2.91,
+       2.98,
+       3.05,
+       3.05
+      ],
+      [
+       3.94,
+       3.94,
+       3.93,
+       4.13,
+       4.33,
+       4.4,
+       4.47,
+       4.49,
+       4.51,
+       4.47,
+       4.43,
+       4.59,
+       4.75,
+       4.93,
+       5.11,
+       5.06,
+       5.02,
+       4.78,
+       4.53,
+       4.51,
+       4.49,
+       4.31,
+       4.14,
+       3.88,
+       3.62,
+       3.48,
+       3.33,
+       3.35,
+       3.37,
+       3.5,
+       3.62,
+       3.62
+      ]
+     ],
+     "why": "Environment Agency 1 m ground data, 2017-2018 and 2020: median every 2 m, mean of both surveys; a surface only"
+    },
+    "status": "inferred",
+    "basis": "Northern bank west of the train shed: rows 26.85 to 30.85 m from the southern track"
+   },
+   "islands": {
+    "value": [
+     4.525,
+     18.3
+    ],
+    "status": "inferred",
+    "basis": "Centrelines of the two islands from the platform 4 track centre, computed from the earlier track positions. The mapped islands drift south towards the east and reach 3.7 and 16.6 at the stair heads, matching the mapped stairs. The modelled tracks are straight, so the stairs follow the island centrelines, 0.8 and 1.7 m north of the map"
+   }
+  },
+  "link": {
+   "stair_width": {
+    "value": 2.4,
+    "status": "illustrative",
+    "basis": "Width of the platform to concourse stairs"
+   },
+   "top_x": {
+    "value": 65.8,
+    "status": "inferred",
+    "basis": "OpenStreetMap ways 1476248405 and 1476248408. Earlier model 61.0"
+   },
+   "tread": {
+    "value": 0.2857,
+    "status": "illustrative",
+    "basis": "Tread depth, divided from the stair head position and platform length"
+   },
+   "landing": {
+    "value": 1.3,
+    "status": "illustrative",
+    "basis": "Landing length"
+   },
+   "risers_west": {
+    "value": [
+     14,
+     14
+    ],
+    "status": "inferred",
+    "basis": "Westbound island, two flights from the bottom: step count from londondrum.com"
+   },
+   "risers_east": {
+    "value": [
+     13,
+     14
+    ],
+    "status": "inferred",
+    "basis": "Eastbound island, two flights from the bottom: step count from londondrum.com"
+   }
+  },
+  "hall": {
+   "x": {
+    "value": [
+     64.6,
+     68,
+     77.2
+    ],
+    "status": "inferred",
+    "basis": "Extent of the concourse: [front edge towards the platforms, east end of train shed, east wall]. OpenStreetMap has the north-south route at x=65.6 to 66 and the west face of the outer wall at 67 to 68; east wall illustrative"
+   },
+   "y": {
+    "value": [
+     1.2,
+     23.3
+    ],
+    "status": "illustrative",
+    "basis": "North and south ends of the concourse"
+   },
+   "height": {
+    "value": 2.95,
+    "status": "illustrative",
+    "basis": "Headroom"
+   },
+   "roof_z": {
+    "value": 8.2,
+    "status": "illustrative",
+    "basis": "Underside of roof slab above rail"
+   },
+   "slab": {
+    "value": 0.35,
+    "status": "illustrative",
+    "basis": "Slab thickness"
+   },
+   "girder_up": {
+    "value": 0.3,
+    "status": "illustrative",
+    "basis": "Height of the deep front beam above the floor; photographs show a very deep beam"
+   },
+   "beams_x": {
+    "value": [
+     66.6,
+     69.2,
+     72.4,
+     75.6
+    ],
+    "status": "illustrative",
+    "basis": "Beams under the slab"
+   },
+   "column_x": {
+    "value": 66.6,
+    "status": "illustrative",
+    "basis": "Columns on the island ends that carry the concourse"
+   },
+   "name_x": {
+    "value": 72.4,
+    "status": "illustrative",
+    "basis": "Name signs"
+   },
+   "ads_x": {
+    "value": [
+     70.2,
+     72.4,
+     74.6
+    ],
+    "status": "illustrative",
+    "basis": "Advertisements"
+   },
+   "help_y": {
+    "value": 15.6,
+    "status": "illustrative",
+    "basis": "Help points"
+   }
+  },
+  "house": {
+   "hall_y": {
+    "value": [
+     5.8,
+     12.6
+    ],
+    "status": "inferred",
+    "basis": "Exit hall centred on y=9.2 from OpenStreetMap (way 162176858); width illustrative"
+   },
+   "gate_x": {
+    "value": 79.6,
+    "status": "inferred",
+    "basis": "Gates between the concourse and the steps, clear of the walking routes; inferred"
+   },
+   "gates": {
+    "value": [
+     -2.4,
+     -1.6,
+     -0.8,
+     0,
+     0.8,
+     1.6,
+     2.4
+    ],
+    "status": "illustrative",
+    "basis": "Gate cabinets, from the centreline"
+   },
+   "steps_x": {
+    "value": [
+     82.4,
+     84.8
+    ],
+    "status": "illustrative",
+    "basis": "Extent of the 8 steps"
+   },
+   "step_count": {
+    "value": 8,
+    "status": "inferred",
+    "basis": "Step count from londondrum.com"
+   },
+   "front_x": {
+    "value": [
+     87.75,
+     88.2
+    ],
+    "status": "inferred",
+    "basis": "Inner and outer faces of the street wall. OpenStreetMap places the main door at (88.2, 9.2) (node 1591175886)"
+   },
+   "front_y": {
+    "value": [
+     -4.4,
+     22.8
+    ],
+    "status": "inferred",
+    "basis": "North and south ends of the front. OpenStreetMap has the outer wall at -4.4 to 23.2; 0.4 m less at the south here so that the door faces the middle bay"
+   },
+   "bays": {
+    "value": 5,
+    "status": "inferred",
+    "basis": "Five bays: National Heritage List entry 1358162"
+   },
+   "ceiling": {
+    "value": 3.1,
+    "status": "illustrative",
+    "basis": "Exit hall headroom from street level"
+   },
+   "door_half": {
+    "value": 2.2,
+    "status": "illustrative",
+    "basis": "Half width of the main door"
+   },
+   "ground_floor": {
+    "value": 4.4,
+    "status": "illustrative",
+    "basis": "Ground floor height"
+   },
+   "window_sill": {
+    "value": 5.1,
+    "status": "illustrative",
+    "basis": "First floor sill"
+   },
+   "window_spring": {
+    "value": 6.9,
+    "status": "illustrative",
+    "basis": "Arch springing"
+   },
+   "window_half": {
+    "value": 1.45,
+    "status": "illustrative",
+    "basis": "Half width of windows"
+   },
+   "cornice_z": {
+    "value": 8.9,
+    "status": "illustrative",
+    "basis": "Cornice; 10.4 m in total with the parapet, equal to this frontage in the London base map"
+   },
+   "machines_x": {
+    "value": [
+     81.4
+    ],
+    "status": "illustrative",
+    "basis": "Ticket machines"
+   },
+   "ads_x": {
+    "value": [
+     81.4
+    ],
+    "status": "illustrative",
+    "basis": "Advertisements"
+   },
+   "chimneys": {
+    "value": [
+     [
+      80,
+      2
+     ],
+     [
+      82.5,
+      18
+     ]
+    ],
+    "status": "illustrative",
+    "basis": "Chimneys"
+   },
+   "road_x": {
+    "value": [
+     88.2,
+     95.5,
+     103.5
+    ],
+    "status": "inferred",
+    "basis": "Extent of pavement and carriageway. Both ground surveys drop 4 to 8 cm between 95 and 96, so the kerb is at 95.5"
+   },
+   "pave_y": {
+    "value": [
+     -4.4,
+     22.8
+    ],
+    "status": "illustrative",
+    "basis": "Length of pavement drawn"
+   },
+   "road_y": {
+    "value": [
+     1.5,
+     18.5
+    ],
+    "status": "illustrative",
+    "basis": "Length of carriageway drawn near the crossings"
+   },
+   "crossings_y": {
+    "value": [
+     5.5,
+     14.5
+    ],
+    "status": "inferred",
+    "basis": "OpenStreetMap (way 57659731, node 8526730133), signal-controlled"
+   },
+   "crossing_half": {
+    "value": 1.5,
+    "status": "inferred",
+    "basis": "Half width of the crossings"
+   },
+   "lamps": {
+    "value": [
+     [
+      94.3,
+      0.6
+     ],
+     [
+      94.3,
+      19.4
+     ]
+    ],
+    "status": "illustrative",
+    "basis": "Street lamps"
+   },
+   "bin": {
+    "value": [
+     89.3,
+     2.2
+    ],
+    "status": "illustrative",
+    "basis": "Litter bins"
+   },
+   "kiosk": {
+    "value": [
+     94.2,
+     1.96,
+     1.3,
+     2.9
+    ],
+    "status": "illustrative",
+    "basis": "Blue kiosk by the entrance: [centre x, centre y, side, height]. Base-map building_410 is centred on (94.37, 1.96) and 1.5 m square; moved 0.17 m into the pavement and reduced to 1.3 m, 0.2 m from the black railings; size and height illustrative"
+   }
+  },
+  "bridge": {
+   "x": {
+    "value": -83.2,
+    "status": "inferred",
+    "basis": "Centreline of the west footbridge, -83.7 to -82.7 in OpenStreetMap (way 162176864)"
+   },
+   "y": {
+    "value": [
+     3.275,
+     30.7
+    ],
+    "status": "inferred",
+    "basis": "North and south ends of the west footbridge; OpenStreetMap reaches 30.1"
+   },
+   "deck_width": {
+    "value": 2.5,
+    "status": "illustrative",
+    "basis": "Bridge width"
+   },
+   "slab": {
+    "value": 0.3,
+    "status": "illustrative",
+    "basis": "Deck thickness"
+   },
+   "stair_width": {
+    "value": 2,
+    "status": "illustrative",
+    "basis": "Stair width"
+   },
+   "tread": {
+    "value": 0.3,
+    "status": "illustrative",
+    "basis": "Tread depth"
+   },
+   "landing": {
+    "value": 1.5,
+    "status": "illustrative",
+    "basis": "Landing"
+   },
+   "risers": {
+    "value": [
+     12,
+     12
+    ],
+    "status": "inferred",
+    "basis": "24 steps in OpenStreetMap; division into two flights illustrative"
+   },
+   "leg_from": {
+    "value": [
+     -83.7,
+     6
+    ],
+    "status": "inferred",
+    "basis": "Junction of the leg towards Warwick Road, OpenStreetMap (way 833168051)"
+   },
+   "leg_length": {
+    "value": 11.75,
+    "status": "inferred",
+    "basis": "Drawn as far as the mapped corner at (-92, -2.3); the 70 m further west to the Warwick Road entrance is not modelled"
+   },
+   "leg_width": {
+    "value": 2.2,
+    "status": "illustrative",
+    "basis": "Width"
+   },
+   "legs": {
+    "value": [
+     [
+      -83.2,
+      4.6
+     ],
+     [
+      -83.2,
+      18.3
+     ],
+     [
+      -83.2,
+      28
+     ],
+     [
+      -77,
+      4.525
+     ],
+     [
+      -77,
+      18.3
+     ],
+     [
+      -71.2,
+      4.525
+     ],
+     [
+      -71.2,
+      18.3
+     ],
+     [
+      -91.5,
+      -2.2
+     ]
+    ],
+    "status": "illustrative",
+    "basis": "Steel columns on the island ends or outside the tracks. None between tracks 2 and 3, where the 3.4 m gap would leave 5 cm to passing trains"
+   },
+   "north_y": {
+    "value": 22.05,
+    "status": "inferred",
+    "basis": "Centreline of the northern walkway, 21.8 to 22.1 in OpenStreetMap"
+   },
+   "north_width": {
+    "value": 2,
+    "status": "illustrative",
+    "basis": "Width"
+   },
+   "north_out_y": {
+    "value": 29.7,
+    "status": "inferred",
+    "basis": "Centreline beyond the train shed, 30.1 to 30.5 in OpenStreetMap, drawn slightly further south to clear the northern bank"
+   },
+   "north_turn": {
+    "value": [
+     -41,
+     -48.65
+    ],
+    "status": "inferred",
+    "basis": "Extent of the oblique section, -37.2 to -45 in OpenStreetMap"
+   },
+   "bracket_pitch": {
+    "value": 4.45,
+    "status": "illustrative",
+    "basis": "Raking strut spacing"
+   },
+   "north_legs": {
+    "value": [
+     [
+      -45.4,
+      26.4,
+      0.3
+     ],
+     [
+      -52,
+      29.7,
+      2.6
+     ],
+     [
+      -60,
+      29.7,
+      2.6
+     ],
+     [
+      -68,
+      29.7,
+      2.6
+     ],
+     [
+      -76,
+      29.7,
+      2.6
+     ]
+    ],
+    "status": "illustrative",
+    "basis": "Steel columns beyond the train shed, [x, y, base height]"
+   },
+   "mid_x": {
+    "value": -25,
+    "status": "inferred",
+    "basis": "Centreline of the middle footbridge, -25.2 to -24.2 in OpenStreetMap (way 162176862)"
+   },
+   "mid_width": {
+    "value": 2,
+    "status": "illustrative",
+    "basis": "Width"
+   },
+   "mid_y0": {
+    "value": 3.2,
+    "status": "inferred",
+    "basis": "South end of the middle footbridge"
+   },
+   "lift_x": {
+    "value": -28.3,
+    "status": "inferred",
+    "basis": "Two lifts, at -28.3 and -28.1 in OpenStreetMap"
+   },
+   "lift_size": {
+    "value": [
+     2,
+     1.7
+    ],
+    "status": "illustrative",
+    "basis": "Lift tower size"
+   },
+   "lift_top": {
+    "value": 7.95,
+    "status": "illustrative",
+    "basis": "Lift tower top above rail"
+   }
+  }
+ }
+}

@@ -1,0 +1,784 @@
+{
+ "units": "metres and degrees",
+ "parameters": {
+  "station": {
+   "name": {
+    "value": "Knightsbridge",
+    "status": "inferred",
+    "basis": "Station name text, TfL station list"
+   },
+   "street_level": {
+    "value": 10.15,
+    "status": "inferred",
+    "basis": "Same as levels.street"
+   }
+  },
+  "levels": {
+   "street": {
+    "value": 10.15,
+    "status": "inferred",
+    "basis": "Pavement outside exit D at the street corner. Two Environment Agency 1 m surveys (2017-2018, 2020) give 9.72 to 10.22 at the two doors; ticket hall 6.06 plus 26 steps of 0.157"
+   },
+   "piccadilly_rail": {
+    "value": -13.3,
+    "status": "inferred",
+    "basis": "TfL level table 86.7 minus 100, both directions; single source. Earlier model -16.51 eastbound and -12.92 westbound"
+   }
+  },
+  "track": {
+   "gauge": {
+    "value": 1.435,
+    "status": "inferred",
+    "basis": "Standard gauge 1.435 m between inner rail faces, used by the London Underground. The earlier model measured between rail centres"
+   },
+   "rail_height": {
+    "value": 0.145,
+    "status": "inferred",
+    "basis": "Common height of 95 lb bullhead rail, about 145 mm, for the deep platforms"
+   },
+   "positive_offset": {
+    "value": 0.406,
+    "status": "inferred",
+    "basis": "Positive rail centre to inner running rail face, about 16 in; within 6 mm of the earlier model"
+   },
+   "positive_top": {
+    "value": 0.076,
+    "status": "inferred",
+    "basis": "About 3 in above the running rail; earlier model 0.075"
+   },
+   "negative_top": {
+    "value": 0.038,
+    "status": "inferred",
+    "basis": "About 1.5 in above the running rail; earlier model 0.038"
+   },
+   "conductor_width": {
+    "value": 0.08,
+    "status": "inferred",
+    "basis": "Earlier model 0.08"
+   },
+   "insulator_pitch_deep": {
+    "value": 2.8,
+    "status": "inferred",
+    "basis": "Insulator spacing from the earlier model"
+   },
+   "sleeper_pitch_deep": {
+    "value": 0.7,
+    "status": "inferred",
+    "basis": "Earlier model 0.70"
+   }
+  },
+  "deep": {
+   "platform_length": {
+    "value": 108,
+    "status": "inferred",
+    "basis": "Earlier model 108; a six-car 1973 stock train is 106.8 long"
+   },
+   "edge_y": {
+    "value": 1.42,
+    "status": "inferred",
+    "basis": "Platform edge to track centre, earlier model"
+   },
+   "floor_z": {
+    "value": 0.75,
+    "status": "inferred",
+    "basis": "Platform above rail, earlier model"
+   },
+   "tunnel_radius": {
+    "value": 3.25,
+    "status": "inferred",
+    "basis": "Platform tunnel inner radius, earlier model; early deep platform tunnels were commonly about 21 ft 2.5 in across (radius 3.23)"
+   },
+   "tunnel_cy": {
+    "value": 1.2,
+    "status": "inferred",
+    "basis": "Lateral position of the tunnel centre, earlier model"
+   },
+   "tunnel_cz": {
+    "value": 1.9,
+    "status": "inferred",
+    "basis": "Height of the tunnel centre, earlier model"
+   },
+   "tunnel_overrun": {
+    "value": 3,
+    "status": "inferred",
+    "basis": "Platform end to end wall, earlier model 57-54"
+   },
+   "running_radius": {
+    "value": 1.8,
+    "status": "inferred",
+    "basis": "Running tunnel inner radius, earlier model; early running tunnels were commonly about 11 ft 8.25 in across (radius 1.78)"
+   },
+   "running_cz": {
+    "value": 1.45,
+    "status": "inferred",
+    "basis": "Earlier model"
+   },
+   "running_length": {
+    "value": 7,
+    "status": "illustrative",
+    "basis": "Only a short length is modelled beyond the end wall, earlier model"
+   },
+   "ring_pitch": {
+    "value": 0.508,
+    "status": "inferred",
+    "basis": "One cast iron lining ring is about 20 in wide; the earlier model used 1.2 at the mouths only"
+   },
+   "tile_course": {
+    "value": 0.152,
+    "status": "illustrative",
+    "basis": "One tile course is about 6 in high"
+   },
+   "tile_length": {
+    "value": 0.46,
+    "status": "illustrative",
+    "basis": "Running bond; real tiles are shorter, lengthened here to save triangles. The earlier model used a texture"
+   },
+   "passages_x": {
+    "value": [
+     2.7,
+     24.4,
+     -48.8
+    ],
+    "status": "inferred",
+    "basis": "Three openings on the westbound platform. OpenStreetMap, viewed 2026-12-23; single source. The eastbound platform has its own positions. Earlier model -28 and 18 on both platforms"
+   },
+   "passage_width": {
+    "value": 2.4,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "passage_end_y": {
+    "value": 6.947,
+    "status": "inferred",
+    "basis": "Inner end of the passages at the lobby wall between the platforms; each opening differs"
+   },
+   "name_pitch": {
+    "value": 24,
+    "status": "illustrative",
+    "basis": "Name sign spacing, earlier model"
+   },
+   "benches_x": {
+    "value": [
+     47,
+     36.4,
+     8.6,
+     -8,
+     -33,
+     -22
+    ],
+    "status": "illustrative",
+    "basis": "Pairs of benches, clear of the three openings"
+   },
+   "light_pitch": {
+    "value": 1.5,
+    "status": "illustrative",
+    "basis": "Photographs show a continuous row of square lamps along the crown; spacing illustrative"
+   },
+   "cable_bracket_pitch": {
+    "value": 1.524,
+    "status": "illustrative",
+    "basis": "One bracket per three rings"
+   },
+   "cables": {
+    "value": 5,
+    "status": "illustrative",
+    "basis": "Cable count on the track-side wall; the earlier model had 3 at the mouths only"
+   },
+   "mirror": {
+    "value": false,
+    "status": "inferred",
+    "basis": "The platforms here are not turned. The earlier model had the two directions swapped, and correcting that makes both face inwards"
+   }
+  },
+  "platform_edge": {
+   "coping": {
+    "value": 0.3,
+    "status": "inferred",
+    "basis": "Coping width, earlier model"
+   },
+   "coping_unit": {
+    "value": 0.9,
+    "status": "illustrative",
+    "basis": "Length of one coping block; a single strip in the earlier model"
+   },
+   "tactile": {
+    "value": 0.4,
+    "status": "inferred",
+    "basis": "Tactile block width 400 mm, earlier model"
+   },
+   "blister_pitch": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "About 67 mm in reality; enlarged to 100 mm with square studs to save triangles. The earlier model used a texture"
+   },
+   "yellow_line": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "Yellow line width; no separate line in the earlier model"
+   },
+   "gap_text_pitch": {
+    "value": 12,
+    "status": "illustrative",
+    "basis": "Spacing of the MIND THE GAP text"
+   },
+   "gap_text_cap": {
+    "value": 0.13,
+    "status": "illustrative",
+    "basis": "Letter height"
+   }
+  },
+  "rail_guard": {
+   "post_d": {
+    "value": 0.06,
+    "status": "inferred",
+    "basis": "End railing post diameter, matches the earlier model"
+   },
+   "rail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Rail diameter, matches the earlier model"
+   },
+   "height": {
+    "value": 1.1,
+    "status": "inferred",
+    "basis": "Matches the earlier model"
+   },
+   "mid": {
+    "value": 0.5,
+    "status": "inferred",
+    "basis": "Middle rail height, matches the earlier model"
+   },
+   "pitch": {
+    "value": 0.64,
+    "status": "inferred",
+    "basis": "Post spacing, matches the earlier model"
+   },
+   "handrail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Stair and footbridge handrail diameter, matches the earlier model"
+   }
+  },
+  "tile_ring": {
+   "on": {
+    "value": false,
+    "status": "inferred",
+    "basis": "Two written sources mention no rings: the diamondgeezer blog describes silver cladding without old tiles, and English Wikipedia describes a 2005 refurbishment with metal cladding over the early tiles. Photographs show none"
+   },
+   "color": {
+    "value": "#4a2a26",
+    "status": "inferred",
+    "basis": "Rings are off at this station; the row is unused and kept for the shared generator"
+   },
+   "pitch": {
+    "value": 3.4,
+    "status": "illustrative",
+    "basis": "No source for the spacing"
+   },
+   "width": {
+    "value": 0.3,
+    "status": "illustrative",
+    "basis": "No source for the width"
+   }
+  },
+  "link": {
+   "bridge_rise": {
+    "value": 3.0,
+    "status": "inferred",
+    "basis": "Platform -12.55 to passage -9.55, worked back from the CULG ticket hall and escalator rise"
+   },
+   "escalator_rise": {
+    "value": 15.61,
+    "status": "inferred",
+    "basis": "CULG escalator table, davros.myzen.co.uk/rail/culg/vertical.html, viewed 2026-12-23: Knightsbridge Nos. 4 to 6, rise 15.61 m"
+   },
+   "escalator_steps": {
+    "value": 67,
+    "status": "inferred",
+    "basis": "Computed from the rise at 30 degrees, riser 0.233"
+   },
+   "step_run": {
+    "value": 0.4015,
+    "status": "inferred",
+    "basis": "Escalator treads are commonly about 0.40 deep"
+   },
+   "exit_risers": {
+    "value": [
+     7,
+     13,
+     6
+    ],
+    "status": "inferred",
+    "basis": "Step counts of the three street flights, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "lobby_y": {
+    "value": [
+     6.95,
+     9.15
+    ],
+    "status": "inferred",
+    "basis": "Two walls of the lobby and stairs between the platforms. The mapped stair centreline runs from 7.7 to 8.5, 8.05 used here; width 2.2 follows the mapped upper lobby"
+   },
+   "cross_x": {
+    "value": [
+     2.7,
+     24.4,
+     -48.8
+    ],
+    "status": "inferred",
+    "basis": "Three cross passages, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "stair_foot": {
+    "value": [
+     4.74,
+     22.96
+    ],
+    "status": "inferred",
+    "basis": "Feet of the two 20-step stairs, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "low_risers": {
+    "value": 20,
+    "status": "inferred",
+    "basis": "Step count, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "low_tread": {
+    "value": 0.269,
+    "status": "inferred",
+    "basis": "Mapped length 5.38 m divided by 20 steps"
+   },
+   "lobby_height": {
+    "value": 3.1,
+    "status": "illustrative",
+    "basis": "Lobby headroom, above the 3.0 m arched openings"
+   },
+   "upper_height": {
+    "value": 2.5,
+    "status": "illustrative",
+    "basis": "Headroom of the stairs and upper lobby"
+   },
+   "west_lobby_y": {
+    "value": [
+     5.6,
+     7.8
+    ],
+    "status": "illustrative",
+    "basis": "Two walls of the western passage; the platform tunnels are close here and leave room for 2.2 m"
+   },
+   "west_end": {
+    "value": -56.5,
+    "status": "illustrative",
+    "basis": "The passage towards exit A is closed here"
+   },
+   "bridge_x": {
+    "value": [
+     11.6,
+     15.4
+    ],
+    "status": "inferred",
+    "basis": "Centrelines of the two passages over the westbound track, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "bridge_width": {
+    "value": 2.2,
+    "status": "inferred",
+    "basis": "Passage width, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "bridge_height": {
+    "value": 2.4,
+    "status": "illustrative",
+    "basis": "Passage headroom"
+   },
+   "south_y": {
+    "value": -2.97,
+    "status": "inferred",
+    "basis": "South end of the passages at the escalator foot hall, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "foot": {
+    "value": [
+     21.84,
+     -5.95
+    ],
+    "status": "inferred",
+    "basis": "Foot of the fixed stair in the middle, origin of the escalator and ticket hall frame, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "turn": {
+    "value": 5.48,
+    "status": "inferred",
+    "basis": "Escalator direction relative to the westbound platform, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "half_width": {
+    "value": 3.45,
+    "status": "inferred",
+    "basis": "Half width of the shaft and escalator head, following the mapped outline"
+   },
+   "escalator_start": {
+    "value": -0.1,
+    "status": "illustrative",
+    "basis": "Start of the slope; the map draws about 4 m of level floor at each end"
+   },
+   "hall_low": {
+    "value": 3.0,
+    "status": "illustrative",
+    "basis": "Headroom of the hall at the escalator foot"
+   },
+   "lane_offset": {
+    "value": 2.23,
+    "status": "inferred",
+    "basis": "The two escalators are 4.46 m apart, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "lane_width": {
+    "value": 1.0,
+    "status": "inferred",
+    "basis": "Escalator steps are commonly 1 m wide"
+   },
+   "stair_width": {
+    "value": 1.5,
+    "status": "illustrative",
+    "basis": "Fixed stair width estimated from photographs"
+   },
+   "stair_flights": {
+    "value": [
+     17,
+     17,
+     17,
+     17,
+     17,
+     3
+    ],
+    "status": "inferred",
+    "basis": "OpenStreetMap gives three flights of 17 steps and one of 3; the two flights without a count are taken as 17"
+   },
+   "stair_landing": {
+    "value": 0.9,
+    "status": "inferred",
+    "basis": "Landing length, 0.95 to 1.04 on the map"
+   },
+   "stair_start": {
+    "value": 0.5,
+    "status": "inferred",
+    "basis": "Start of the fixed stair"
+   },
+   "stair_end": {
+    "value": 27.9,
+    "status": "inferred",
+    "basis": "End of the fixed stair, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "shaft_spring": {
+    "value": 2.35,
+    "status": "illustrative",
+    "basis": "Height of the straight shaft walls"
+   },
+   "shaft_rise": {
+    "value": 0.5,
+    "status": "illustrative",
+    "basis": "Further rise of the shaft vault"
+   },
+   "hall_centre": {
+    "value": [
+     0,
+     45.15
+    ],
+    "status": "inferred",
+    "basis": "Rotunda centre, OpenStreetMap, viewed 2026-12-23; single source; within 0.16 m of the escalator centreline"
+   },
+   "hall_radius": {
+    "value": 9.15,
+    "status": "inferred",
+    "basis": "Rotunda radius from the mapped outline"
+   },
+   "hall_height": {
+    "value": 3.0,
+    "status": "illustrative",
+    "basis": "Ticket hall headroom"
+   },
+   "gate_at": {
+    "value": 33.4,
+    "status": "illustrative",
+    "basis": "Distance from gates to escalator foot"
+   },
+   "gate_lanes": {
+    "value": 8,
+    "status": "illustrative",
+    "basis": "Number of gate aisles"
+   },
+   "gate_pitch": {
+    "value": 0.8,
+    "status": "illustrative",
+    "basis": "Gate aisle spacing, as at the other stations"
+   },
+   "column_ring": {
+    "value": 5.6,
+    "status": "illustrative",
+    "basis": "Distance of the four columns from the centre"
+   },
+   "exit_door": {
+    "value": [
+     -19.5,
+     19.5
+    ],
+    "status": "inferred",
+    "basis": "Angular range of the opening to exit D, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "side_doors": {
+    "value": [
+     [
+      24.4,
+      40.4
+     ],
+     [
+      115.5,
+      134.5
+     ]
+    ],
+    "status": "inferred",
+    "basis": "Openings to exits C and B, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "exit_corners": {
+    "value": [
+     [
+      13.3,
+      47.6
+     ],
+     [
+      14.2,
+      45.5
+     ]
+    ],
+    "status": "inferred",
+    "basis": "Two outer wall corners of the exit D passage, OpenStreetMap, viewed 2026-12-23; single source, straightened"
+   },
+   "exit_height": {
+    "value": 2.7,
+    "status": "illustrative",
+    "basis": "Passage headroom"
+   },
+   "exit_at": {
+    "value": [
+     12.49,
+     41.29
+    ],
+    "status": "inferred",
+    "basis": "Centre of the first street step, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "exit_turn": {
+    "value": 201.62,
+    "status": "inferred",
+    "basis": "Direction of the street stairs, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "exit_half": {
+    "value": 1.55,
+    "status": "inferred",
+    "basis": "Half width of the street stairs, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "exit_tread1": {
+    "value": 0.255,
+    "status": "inferred",
+    "basis": "7 steps over 1.78 m on the map"
+   },
+   "exit_landing": {
+    "value": 1.515,
+    "status": "inferred",
+    "basis": "Landing length, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "exit_tread2": {
+    "value": 0.277,
+    "status": "inferred",
+    "basis": "13 steps over 3.64 m on the map"
+   },
+   "exit_tread3": {
+    "value": 0.25,
+    "status": "inferred",
+    "basis": "6 steps over 1.49 m on the map"
+   },
+   "back_wall": {
+    "value": [
+     [
+      -2.2,
+      8.65
+     ],
+     [
+      -1.5,
+      8.85
+     ],
+     [
+      1.6,
+      8.85
+     ],
+     [
+      2.3,
+      8.7
+     ]
+    ],
+    "status": "inferred",
+    "basis": "Rear wall of the landing in the corner building, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "door_half": {
+    "value": 0.85,
+    "status": "inferred",
+    "basis": "Half width of the two doors, 1.8 to 1.9 m on the map less the walls"
+   },
+   "door_depth": {
+    "value": 2.0,
+    "status": "inferred",
+    "basis": "Distance from the outer wall to the first of the six steps inside the door"
+   },
+   "house_clear": {
+    "value": 2.75,
+    "status": "illustrative",
+    "basis": "Street to ceiling"
+   },
+   "fronts": {
+    "value": [
+     {
+      "from": [
+       2.04,
+       4.2
+      ],
+      "to": [
+       7.06,
+       10.42
+      ],
+      "door": 2.7,
+      "windows": [
+       [
+        4.3,
+        7.5
+       ]
+      ]
+     },
+     {
+      "from": [
+       -5.85,
+       8.5
+      ],
+      "to": [
+       -1.82,
+       4.12
+      ],
+      "door": 3.2,
+      "windows": [
+       [
+        0.4,
+        1.7
+       ]
+      ]
+     },
+     {
+      "from": [
+       -1.82,
+       4.12
+      ],
+      "to": [
+       2.04,
+       4.2
+      ],
+      "windows": [
+       [
+        0.6,
+        3.26
+       ]
+      ]
+     }
+    ],
+    "status": "inferred",
+    "basis": "Both outer walls and the chamfered corner follow building 970 in the London base map; doors from OpenStreetMap; shop windows illustrative"
+   },
+   "house_height": {
+    "value": 4.6,
+    "status": "illustrative",
+    "basis": "Ground floor height; the upper floors are in the base map"
+   },
+   "pavement": {
+    "value": 4,
+    "status": "illustrative",
+    "basis": "Pavement width drawn"
+   }
+  },
+  "wall_panels": {
+   "on": {
+    "value": true,
+    "status": "inferred",
+    "basis": "Two written sources and two photographs show metal panels on the platform walls instead of tiles"
+   },
+   "color": {
+    "value": "#6f757b",
+    "status": "inferred",
+    "basis": "Dark silver grey from two 2008 platform photographs on Wikimedia Commons; shade illustrative"
+   },
+   "joint": {
+    "value": "#474c51",
+    "status": "illustrative",
+    "basis": "Panel joint colour"
+   },
+   "line": {
+    "value": "#27408b",
+    "status": "inferred",
+    "basis": "Photographs: a dark blue line along the top of the station name band"
+   },
+   "rows": {
+    "value": [
+     1.55,
+     2.2,
+     3.35
+    ],
+    "status": "illustrative",
+    "basis": "Height of the horizontal joints above rail"
+   },
+   "pitch": {
+    "value": 1.6,
+    "status": "illustrative",
+    "basis": "Vertical joint spacing"
+   },
+   "crown_to": {
+    "value": 66,
+    "status": "inferred",
+    "basis": "Photographs: metal panels continue over the lower vault; extent in degrees illustrative"
+   },
+   "basis": {
+    "value": "Two platform photographs on Wikimedia Commons (Sunil060902, 2008-09-03, CC BY-SA 3.0) and two written descriptions",
+    "status": "inferred",
+    "basis": "Text for the scene note"
+   }
+  },
+  "edge_back": {
+   "length": {
+    "value": 5,
+    "status": "illustrative",
+    "basis": "The westbound platform edge tapers over the last 5 m at the approach end, as at South Kensington"
+   },
+   "by": {
+    "value": 0.05,
+    "status": "illustrative",
+    "basis": "A 5 cm taper"
+   }
+  },
+  "tunnel_wider": {
+   "tight": {
+    "value": 0.15,
+    "status": "illustrative",
+    "basis": "Extra running tunnel radius at the north-east end of both platforms, where a tight curve follows, as at South Kensington"
+   },
+   "easy": {
+    "value": 0.05,
+    "status": "illustrative",
+    "basis": "Extra radius at the gentler south-west end"
+   }
+  },
+  "flat_crown": {
+   "x0": {
+    "value": 10.2,
+    "status": "inferred",
+    "basis": "Start of the flattened vault on the westbound platform, where two passages cross above, OpenStreetMap, viewed 2026-12-23; single source"
+   },
+   "x1": {
+    "value": 16.8,
+    "status": "inferred",
+    "basis": "End of the flattened vault, 6.6 m long"
+   },
+   "z": {
+    "value": 3.4,
+    "status": "inferred",
+    "basis": "Ceiling above rail. Modelling rule: at least 2.5 m above the platform and 30 cm above the train roof. Now 2.65 m and about 0.5 m"
+   }
+  }
+ }
+}

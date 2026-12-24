@@ -1,0 +1,630 @@
+{
+ "units": "metres and degrees",
+ "parameters": {
+  "station": {
+   "name": {
+    "value": "Barons Court",
+    "status": "inferred",
+    "basis": "Station name text, TfL station list"
+   },
+   "street_level": {
+    "value": 6.1,
+    "status": "inferred",
+    "basis": "Same as levels.street"
+   }
+  },
+  "levels": {
+   "district_rail": {
+    "value": 1.9,
+    "status": "inferred",
+    "basis": "TfL level table (FOI-0493-2223) 101.9 for both directions minus 100, read as rail level. Two Environment Agency 1 m surveys with 0.2 added for ballast agree within 0.00 and -0.01 eastbound, 0.16 and 0.01 westbound. Earlier model 2.05"
+   },
+   "piccadilly_eastbound_rail": {
+    "value": 2.1,
+    "status": "inferred",
+    "basis": "TfL level table (FOI-0493-2223) 102.1 minus 100. Two ground surveys with 0.2 added differ by 0.11 and -0.01. Earlier model 2.05"
+   },
+   "piccadilly_westbound_rail": {
+    "value": 2.3,
+    "status": "inferred",
+    "basis": "TfL level table (FOI-0493-2223) 102.3 minus 100. Two ground surveys with 0.2 added differ by 0.02 and -0.17. Earlier model 2.05"
+   },
+   "platform": {
+    "value": 2.85,
+    "status": "inferred",
+    "basis": "Platform level. Each island is flat, set 0.95 above the District line rails as in the earlier model, and only 0.75 and 0.55 above the Piccadilly line rails. Tube cars have lower floors, and shared platforms commonly compromise between the two"
+   },
+   "landing": {
+    "value": 6.28,
+    "status": "inferred",
+    "basis": "Rear landing above the railway: District line rail level plus 4.38 from the earlier model"
+   },
+   "street": {
+    "value": 6.1,
+    "status": "inferred",
+    "basis": "Ground outside the entrance, drawn level. 2023 ground data: 6.10 on the road at the south end of the building, 5.44 outside the south door, 5.16 at the north end; the south end value is used. The TfL level table gives 4.6, more than 0.5 m from the ground data, and is not used; earlier model 1.4"
+   }
+  },
+  "track": {
+   "gauge": {
+    "value": 1.435,
+    "status": "inferred",
+    "basis": "Standard gauge 1.435 m between inner rail faces, used by the London Underground. The earlier model measured between rail centres"
+   },
+   "rail_height": {
+    "value": 0.145,
+    "status": "inferred",
+    "basis": "Common height of 95 lb bullhead rail, about 145 mm, for the deep platforms"
+   },
+   "rail_height_fb": {
+    "value": 0.159,
+    "status": "inferred",
+    "basis": "Common height of 113A flat-bottom rail, about 159 mm, for the sub-surface platforms; earlier model 0.160"
+   },
+   "positive_offset": {
+    "value": 0.406,
+    "status": "inferred",
+    "basis": "Positive rail centre to inner running rail face, about 16 in; within 6 mm of the earlier model"
+   },
+   "positive_top": {
+    "value": 0.076,
+    "status": "inferred",
+    "basis": "About 3 in above the running rail; earlier model 0.075"
+   },
+   "negative_top": {
+    "value": 0.038,
+    "status": "inferred",
+    "basis": "About 1.5 in above the running rail; earlier model 0.038"
+   },
+   "conductor_width": {
+    "value": 0.08,
+    "status": "inferred",
+    "basis": "Earlier model 0.08"
+   },
+   "insulator_pitch_deep": {
+    "value": 2.8,
+    "status": "inferred",
+    "basis": "Insulator spacing from the earlier model"
+   },
+   "insulator_pitch_shallow": {
+    "value": 2.25,
+    "status": "illustrative",
+    "basis": "One per three sleepers; the earlier model had no conductor rails on the sub-surface tracks"
+   },
+   "sleeper_pitch_deep": {
+    "value": 0.7,
+    "status": "inferred",
+    "basis": "Earlier model 0.70"
+   },
+   "sleeper_pitch_shallow": {
+    "value": 0.75,
+    "status": "inferred",
+    "basis": "Earlier model 0.75"
+   }
+  },
+  "platform_edge": {
+   "coping": {
+    "value": 0.3,
+    "status": "inferred",
+    "basis": "Coping width, earlier model"
+   },
+   "coping_unit": {
+    "value": 0.9,
+    "status": "illustrative",
+    "basis": "Length of one coping block; a single strip in the earlier model"
+   },
+   "tactile": {
+    "value": 0.4,
+    "status": "inferred",
+    "basis": "Tactile block width 400 mm, earlier model"
+   },
+   "blister_pitch": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "About 67 mm in reality; enlarged to 100 mm with square studs to save triangles. The earlier model used a texture"
+   },
+   "yellow_line": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "Yellow line width; no separate line in the earlier model"
+   },
+   "gap_text_pitch": {
+    "value": 12,
+    "status": "illustrative",
+    "basis": "Spacing of the MIND THE GAP text"
+   },
+   "gap_text_cap": {
+    "value": 0.13,
+    "status": "illustrative",
+    "basis": "Letter height"
+   }
+  },
+  "rail_guard": {
+   "post_d": {
+    "value": 0.06,
+    "status": "inferred",
+    "basis": "End railing post diameter, matches the earlier model"
+   },
+   "rail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Rail diameter, matches the earlier model"
+   },
+   "height": {
+    "value": 1.1,
+    "status": "inferred",
+    "basis": "Matches the earlier model"
+   },
+   "mid": {
+    "value": 0.5,
+    "status": "inferred",
+    "basis": "Middle rail height, matches the earlier model"
+   },
+   "pitch": {
+    "value": 0.64,
+    "status": "inferred",
+    "basis": "Post spacing, matches the earlier model"
+   },
+   "handrail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Stair and footbridge handrail diameter, matches the earlier model"
+   }
+  },
+  "island": {
+   "platform_length": {
+    "value": 124,
+    "status": "inferred",
+    "basis": "Earlier model 124; a seven-car S7 train is about 117.5 long"
+   },
+   "track_length": {
+    "value": 140,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "pier_pitch": {
+    "value": 4.5,
+    "status": "illustrative",
+    "basis": "Brick pier spacing on the retaining wall"
+   },
+   "course_pitch": {
+    "value": 0.225,
+    "status": "illustrative",
+    "basis": "One joint line per three brick courses"
+   },
+   "wall_pave": {
+    "value": 3,
+    "status": "illustrative",
+    "basis": "Width of paving beyond the wall top"
+   },
+   "canopy_length": {
+    "value": 50,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "canopy_z": {
+    "value": 3.78,
+    "status": "illustrative",
+    "basis": "Underside of cornice, earlier model"
+   },
+   "canopy_setback": {
+    "value": 0.55,
+    "status": "illustrative",
+    "basis": "Setback of the eaves from the platform edge, earlier model"
+   },
+   "canopy_rise": {
+    "value": 0.42,
+    "status": "illustrative",
+    "basis": "Rise from eaves to ridge"
+   },
+   "corrugation_pitch": {
+    "value": 0.2,
+    "status": "illustrative",
+    "basis": "Corrugation spacing; about 76 mm in reality, which needs too many parts"
+   },
+   "column_pitch": {
+    "value": 8,
+    "status": "illustrative",
+    "basis": "Canopy column spacing, earlier model"
+   },
+   "names_x": {
+    "value": [
+     -40,
+     -16,
+     0,
+     16,
+     40
+    ],
+    "status": "illustrative",
+    "basis": "Name sign positions; 0, +/-20 and +/-40 in the earlier model, with those at +/-20 moved between canopy columns"
+   },
+   "screens_x": {
+    "value": 14,
+    "status": "illustrative",
+    "basis": "Distance of dot-matrix displays from the platform centre; 12 in the earlier model, moved 2 m clear of a column"
+   },
+   "way_out_x": {
+    "value": 17.5,
+    "status": "illustrative",
+    "basis": "Distance of exit signs from the platform centre"
+   },
+   "benches_x": {
+    "value": [
+     -45,
+     -31,
+     -8,
+     8,
+     31,
+     45
+    ],
+    "status": "illustrative",
+    "basis": "Bench positions, clear of columns, lamp posts and walking routes"
+   },
+   "bench_why": {
+    "value": "Back-to-back timber benches with the station name on the backs: Historic England list entry 1358562; size and position illustrative",
+    "status": "illustrative",
+    "basis": "Text for the part note"
+   },
+   "board_why": {
+    "value": "Free-standing timber station name and poster boards, same source; shape and position illustrative",
+    "status": "illustrative",
+    "basis": "Text for the part note"
+   },
+   "boards_x": {
+    "value": [
+     -35,
+     -22.5,
+     22.5,
+     35
+    ],
+    "status": "illustrative",
+    "basis": "Timber poster board positions, clear of columns and name signs"
+   },
+   "bins_x": {
+    "value": [
+     -42.9,
+     -10.2,
+     10.9,
+     42.2
+    ],
+    "status": "illustrative",
+    "basis": "Litter bin positions, one per face and offset by 0.7 m to keep the aisle clear"
+   },
+   "lamps_x": {
+    "value": [
+     -48.5,
+     -38,
+     -28,
+     28,
+     38,
+     48.5
+    ],
+    "status": "illustrative",
+    "basis": "Lamp post positions, +/-38 and +/-50 in the earlier model; the outer pair moved to 48.5, clear of the stair opening and benches"
+   },
+   "help_x": {
+    "value": 1.6,
+    "status": "illustrative",
+    "basis": "Help point position, 5 in the earlier model; clear of the benches"
+   },
+   "notice_in": {
+    "value": 0.4,
+    "status": "illustrative",
+    "basis": "Distance of the platform end warning sign from the start of the edge railing, clear of the stairs and rear landing columns"
+   }
+  },
+  "walls": {
+   "south_line": {
+    "value": [
+     [
+      -70,
+      -2.3
+     ],
+     [
+      -50,
+      -2.3,
+      2.11
+     ],
+     [
+      -30,
+      -2.3,
+      2.17
+     ],
+     [
+      -10,
+      -2.3,
+      2.28
+     ],
+     [
+      10,
+      -2.3,
+      2.45
+     ],
+     [
+      30,
+      -2.3,
+      2.64
+     ],
+     [
+      40,
+      -2.3,
+      2.83
+     ],
+     [
+      50,
+      -2.3,
+      3.09
+     ],
+     [
+      60,
+      -2.3,
+      3.36
+     ],
+     [
+      70,
+      -2.3,
+      3.52,
+      0
+     ]
+    ],
+    "status": "inferred",
+    "basis": "Retaining wall face outside the westbound District track (south), [x along track, y across, wall top; 0 means no parapet]. The easternmost section lies under the station building and has no parapet. Wall top: mean of two surveys' medians 5 to 9 m outside the wall, less rail level. The face is 2.3 m from the track centre, the closest that clears trains: 0.2 m from the ground data at the platform ends and 2 to 3 m from it in the middle, because the real wall and line curve and the model is straight"
+   },
+   "north_ground": {
+    "value": [
+     [
+      -2.3,
+      -0.22
+     ],
+     [
+      -3,
+      -0.14
+     ],
+     [
+      -4,
+      0.06
+     ],
+     [
+      -5,
+      0.23
+     ],
+     [
+      -6,
+      0.39
+     ],
+     [
+      -8,
+      0.7
+     ],
+     [
+      -10,
+      0.75
+     ],
+     [
+      -12,
+      0.96
+     ]
+    ],
+    "status": "inferred",
+    "basis": "Gentle slope outside the eastbound District track (north), [distance from track centre, height above rail], mean of two surveys' medians for x within +/-66; the surveys differ by up to 0.65"
+   },
+   "north_end": {
+    "value": -12,
+    "status": "illustrative",
+    "basis": "The slope is drawn to 12 m from the track centre, where neighbouring land begins"
+   }
+  },
+  "link": {
+   "stair_x": {
+    "value": [
+     -55.059,
+     -61
+    ],
+    "status": "inferred",
+    "basis": "Start and end of the platform stairs in the first platform frame, earlier model"
+   },
+   "stair_y": {
+    "value": [
+     3.54,
+     14.06
+    ],
+    "status": "inferred",
+    "basis": "Centrelines of the two stairs, equal to the island centrelines; island positions follow from the track spacing"
+   },
+   "stair_width": {
+    "value": 1.6,
+    "status": "illustrative",
+    "basis": "The islands are narrower, so the stairs reduce from 2.0 to 1.6 to leave walking width on both sides; earlier model 1.32"
+   },
+   "stair_risers": {
+    "value": 21,
+    "status": "illustrative",
+    "basis": "Riser about 0.163 and tread about 0.283, earlier model"
+   },
+   "landing_x": {
+    "value": [
+     -66.2,
+     -61
+    ],
+    "status": "illustrative",
+    "basis": "East and west sides of the rear landing, set by the walking routes"
+   },
+   "landing_y": {
+    "value": [
+     0.48,
+     23.38
+    ],
+    "status": "illustrative",
+    "basis": "North and south ends of the rear landing, set by the walking routes"
+   },
+   "gates_x": {
+    "value": [
+     -61.75,
+     -62.65,
+     -63.55,
+     -65.42
+    ],
+    "status": "illustrative",
+    "basis": "Gate cabinets; the two walking routes are only 0.32 m apart, so -63.55 to -65.42 stays one wide aisle"
+   },
+   "gates_y": {
+    "value": 19.78,
+    "status": "illustrative",
+    "basis": "Gates between the southern stair opening and the exit"
+   },
+   "exit_x": {
+    "value": [
+     -65.9,
+     -63.1
+    ],
+    "status": "illustrative",
+    "basis": "Southern exit opening"
+   },
+   "hall_doors_y": {
+    "value": [
+     6.68,
+     11.48
+    ],
+    "status": "illustrative",
+    "basis": "Two openings from the rear landing to the ticket hall"
+   },
+   "name_y": {
+    "value": 17.48,
+    "status": "illustrative",
+    "basis": "Rear landing name signs"
+   },
+   "posters_y": {
+    "value": [
+     3.48,
+     9.28
+    ],
+    "status": "illustrative",
+    "basis": "Advertisement frames"
+   }
+  },
+  "house": {
+   "x": {
+    "value": [
+     -72,
+     -66.34
+    ],
+    "status": "illustrative",
+    "basis": "East and west walls of the station building. The real building is deeper; the walking routes pass its south-east corner and limit the depth"
+   },
+   "y": {
+    "value": [
+     -4.22,
+     23.38
+    ],
+    "status": "illustrative",
+    "basis": "North and south walls of the station building, spanning four tracks and aligned to the rear landing"
+   },
+   "height": {
+    "value": 5.0,
+    "status": "illustrative",
+    "basis": "Cornice height"
+   },
+   "low_height": {
+    "value": 4.2,
+    "status": "illustrative",
+    "basis": "Cornice height of the lower north and south bays"
+   },
+   "low_bay": {
+    "value": 4.0,
+    "status": "illustrative",
+    "basis": "Width of the lower north bay"
+   },
+   "road": {
+    "value": [
+     -90.3,
+     -80.5
+    ],
+    "status": "illustrative",
+    "basis": "Both edges of the Gliddon Road carriageway"
+   },
+   "pave_end": {
+    "value": -93.5,
+    "status": "illustrative",
+    "basis": "Outer edge of the opposite pavement"
+   },
+   "south_end": {
+    "value": 35.28,
+    "status": "illustrative",
+    "basis": "South end of the paving"
+   },
+   "north_end": {
+    "value": -7.72,
+    "status": "illustrative",
+    "basis": "North end of the paving"
+   },
+   "abutment": {
+    "value": [
+     -2.5,
+     20.42
+    ],
+    "status": "inferred",
+    "basis": "Inner faces of both bridge abutments, aligned to the side walls"
+   },
+   "ramp_y": {
+    "value": [
+     24.28,
+     26.28
+    ],
+    "status": "illustrative",
+    "basis": "Short ramp outside the exit from the rear landing to the ground outside, slope about 1:11"
+   },
+   "bollards": {
+    "value": [
+     [
+      -80,
+      -4.72
+     ],
+     [
+      -80,
+      -0.72
+     ],
+     [
+      -80,
+      25.28
+     ],
+     [
+      -80,
+      29.28
+     ]
+    ],
+    "status": "illustrative",
+    "basis": "Bollards"
+   },
+   "lamps": {
+    "value": [
+     [
+      -79.8,
+      2.28
+     ],
+     [
+      -79.8,
+      32.28
+     ]
+    ],
+    "status": "illustrative",
+    "basis": "Street lamps"
+   },
+   "bin": {
+    "value": [
+     -73.2,
+     31.78
+    ],
+    "status": "illustrative",
+    "basis": "Litter bins"
+   },
+   "sign": {
+    "value": [
+     -69,
+     26.78
+    ],
+    "status": "illustrative",
+    "basis": "Station sign"
+   }
+  }
+ }
+}

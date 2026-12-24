@@ -1,0 +1,150 @@
+{
+ "id": "940GZZLUECT",
+ "name": "Earl's Court",
+ "lines": [
+  "Piccadilly",
+  "District"
+ ],
+ "origin_latlon": [
+  51.506427,
+  -0.200473
+ ],
+ "platforms": [
+  {
+   "id": "940GZZLUECT_eastbound",
+   "scene": "eastbound",
+   "origin_enu_m": [
+    478.1773,
+    -1606.5914,
+    -12.6
+   ],
+   "heading_rad": -2.3170919297244286,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUECT_westbound",
+   "scene": "westbound",
+   "origin_enu_m": [
+    485.3694,
+    -1613.2419,
+    -12.6
+   ],
+   "heading_rad": 0.8245007238653641,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUECT_ss_southbound",
+   "scene": "ss_southbound",
+   "origin_enu_m": [
+    456.9772,
+    -1660.4538,
+    2.2
+   ],
+   "heading_rad": 0.8246146341972871,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUECT_ss_southbound_district",
+   "scene": "ss_southbound_district",
+   "origin_enu_m": [
+    450.3323,
+    -1654.3107,
+    2.2
+   ],
+   "heading_rad": -2.316978019392506,
+   "travel": "+x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUECT_ss_northbound",
+   "scene": "ss_northbound",
+   "origin_enu_m": [
+    447.8357,
+    -1652.0026,
+    2.2
+   ],
+   "heading_rad": 0.8246146341972872,
+   "travel": "+x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUECT_ss_northbound_district",
+   "scene": "ss_northbound_district",
+   "origin_enu_m": [
+    439.2465,
+    -1644.062,
+    2.2
+   ],
+   "heading_rad": 3.96620728778708,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "eastbound",
+   "title": "Eastbound platform, Piccadilly line",
+   "file": "scenes/eastbound.js",
+   "placed_by": "940GZZLUECT_eastbound",
+   "bytes": 1396924
+  },
+  {
+   "id": "westbound",
+   "title": "Westbound platform, Piccadilly line",
+   "file": "scenes/westbound.js",
+   "placed_by": "940GZZLUECT_westbound",
+   "bytes": 1348689
+  },
+  {
+   "id": "ss_southbound",
+   "title": "Westbound platform, District line (platform 4, south side of the westbound island), and south wall",
+   "file": "scenes/ss_southbound.js",
+   "placed_by": "940GZZLUECT_ss_southbound",
+   "bytes": 877661
+  },
+  {
+   "id": "ss_southbound_district",
+   "title": "Westbound platform, District line (platform 3, north side of the westbound island)",
+   "file": "scenes/ss_southbound_district.js",
+   "placed_by": "940GZZLUECT_ss_southbound_district",
+   "bytes": 719376
+  },
+  {
+   "id": "ss_northbound",
+   "title": "Eastbound platform, District line (platform 2, south side of the eastbound island)",
+   "file": "scenes/ss_northbound.js",
+   "placed_by": "940GZZLUECT_ss_northbound",
+   "bytes": 758356
+  },
+  {
+   "id": "ss_northbound_district",
+   "title": "Eastbound platform, District line (platform 1, north side of the eastbound island), and north wall",
+   "file": "scenes/ss_northbound_district.js",
+   "placed_by": "940GZZLUECT_ss_northbound_district",
+   "bytes": 760571
+  },
+  {
+   "id": "link",
+   "title": "Platform stairs, concourse above the tracks and three footbridges",
+   "file": "scenes/link.js",
+   "placed_by": "940GZZLUECT_ss_southbound",
+   "bytes": 156062
+  },
+  {
+   "id": "street",
+   "title": "Ticket gates, exit hall, street front, pavement and crossings",
+   "file": "scenes/street.js",
+   "placed_by": "940GZZLUECT_ss_southbound",
+   "bytes": 105473
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "id": "940GZZLUHSD",
+ "name": "Hammersmith (District and Piccadilly lines)",
+ "lines": [
+  "Piccadilly",
+  "District"
+ ],
+ "origin_latlon": [
+  51.506427,
+  -0.200473
+ ],
+ "platforms": [
+  {
+   "id": "940GZZLUHSD_ss_northbound",
+   "scene": "ss_northbound",
+   "origin_enu_m": [
+    -1584.4552,
+    -1600.1818,
+    0.9
+   ],
+   "heading_rad": 5.293247582167737,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUHSD_ss_northbound_piccadilly",
+   "scene": "ss_northbound_piccadilly",
+   "origin_enu_m": [
+    -1576.4973,
+    -1594.9582,
+    0.9
+   ],
+   "heading_rad": 2.151654928577944,
+   "travel": "+x",
+   "platform_height_m": 0.95,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUHSD_ss_southbound",
+   "scene": "ss_southbound",
+   "origin_enu_m": [
+    -1572.4248,
+    -1592.285,
+    0.9
+   ],
+   "heading_rad": -0.9899377250118491,
+   "travel": "+x",
+   "platform_height_m": 0.95,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUHSD_ss_southbound_district",
+   "scene": "ss_southbound_district",
+   "origin_enu_m": [
+    -1564.6627,
+    -1587.19,
+    0.9
+   ],
+   "heading_rad": 2.151654928577944,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "ss_northbound",
+   "title": "Westbound platform, District line (platform 1, south side of the westbound island)",
+   "file": "scenes/ss_northbound.js",
+   "placed_by": "940GZZLUHSD_ss_northbound",
+   "bytes": 716140
+  },
+  {
+   "id": "ss_northbound_piccadilly",
+   "title": "Westbound platform, Piccadilly line (platform 2, north side of the westbound island)",
+   "file": "scenes/ss_northbound_piccadilly.js",
+   "placed_by": "940GZZLUHSD_ss_northbound_piccadilly",
+   "bytes": 594284
+  },
+  {
+   "id": "ss_southbound",
+   "title": "Eastbound platform, Piccadilly line (platform 3, south side of the eastbound island)",
+   "file": "scenes/ss_southbound.js",
+   "placed_by": "940GZZLUHSD_ss_southbound",
+   "bytes": 625100
+  },
+  {
+   "id": "ss_southbound_district",
+   "title": "Eastbound platform, District line (platform 4, north side of the eastbound island)",
+   "file": "scenes/ss_southbound_district.js",
+   "placed_by": "940GZZLUHSD_ss_southbound_district",
+   "bytes": 664554
+  },
+  {
+   "id": "link",
+   "title": "Platform stairs, concourse and the covered sections at both ends",
+   "file": "scenes/link.js",
+   "placed_by": "940GZZLUHSD_ss_northbound",
+   "bytes": 117661
+  },
+  {
+   "id": "street",
+   "title": "Ticket gates, passage and street front",
+   "file": "scenes/street.js",
+   "placed_by": "940GZZLUHSD_ss_northbound",
+   "bytes": 74324
+  }
+ ]
+}

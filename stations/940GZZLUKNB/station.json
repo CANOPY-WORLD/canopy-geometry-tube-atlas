@@ -1,0 +1,69 @@
+{
+ "id": "940GZZLUKNB",
+ "name": "Knightsbridge",
+ "lines": [
+  "Piccadilly"
+ ],
+ "origin_latlon": [
+  51.506427,
+  -0.200473
+ ],
+ "platforms": [
+  {
+   "id": "940GZZLUKNB_eastbound",
+   "scene": "eastbound",
+   "origin_enu_m": [
+    2700.15,
+    -563.34,
+    -13.3
+   ],
+   "heading_rad": -2.328269222,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUKNB_westbound",
+   "scene": "westbound",
+   "origin_enu_m": [
+    2718.12,
+    -565.56,
+    -13.3
+   ],
+   "heading_rad": 0.787143493,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "eastbound",
+   "title": "Eastbound platform, Piccadilly line",
+   "file": "scenes/eastbound.js",
+   "placed_by": "940GZZLUKNB_eastbound",
+   "bytes": 1148919
+  },
+  {
+   "id": "westbound",
+   "title": "Westbound platform, Piccadilly line",
+   "file": "scenes/westbound.js",
+   "placed_by": "940GZZLUKNB_westbound",
+   "bytes": 1148853
+  },
+  {
+   "id": "link",
+   "title": "Cross passages, stairs, passages over the track, escalators, circular ticket hall and stairs to exit D",
+   "file": "scenes/link.js",
+   "placed_by": "940GZZLUKNB_westbound",
+   "bytes": 609272
+  },
+  {
+   "id": "street",
+   "title": "Exit D at the street corner",
+   "file": "scenes/street.js",
+   "placed_by": "940GZZLUKNB_westbound",
+   "bytes": 97630
+  }
+ ]
+}
