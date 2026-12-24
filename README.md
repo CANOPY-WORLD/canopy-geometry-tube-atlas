@@ -62,6 +62,8 @@ In a scene, x runs along the track, y across it and z up. Zero is the top of the
 
 Nothing was measured on site. The parameters comprise 419 inferred and 490 illustrative values. An inferred value comes from a listed source, a calculation or an earlier Canopy model of the same station, and its basis says which. An illustrative value is plausible and has no source. Mapped data gives plan positions, stairs and passages. Ground data gives street and open track levels. Material and finish descriptions come from listed building records and photographs, which were viewed and not copied.
 
+Open tracks were compared with two Environment Agency laser surveys, after allowing for the local offset between the base map and each survey. Barons Court, Turnham Green and the South Kensington District and Circle platforms agree within 2 m. Hammersmith sits about 2 to 3 m north-east of the surveyed tracks, and a correction is planned. A single comparison can be wrong by about 1.5 m. The other platforms are covered or underground and could not be checked.
+
 These limits apply to all eight stations:
 
 - Tracks and platforms are straight and level.

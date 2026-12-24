@@ -26,6 +26,7 @@ Metres above Ordnance Datum.
 
 ## Known limits
 
+- The station sits about 2 to 3 m north-east of the tracks seen in two Environment Agency laser surveys, more at the south-east end than at the north-west end. A correction is planned.
 - The passage to the street crosses three mapped service roads: 995308588, 40286261 and 299269061. OpenStreetMap places the last two on level 2.
 - The shopping centre passage and street front are invented; only their route and level are sourced.
 - The platforms run from -62 to 62 m; the mapped outline runs from -54 to 72 m.
