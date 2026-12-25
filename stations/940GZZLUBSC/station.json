@@ -1,0 +1,110 @@
+{
+ "id": "940GZZLUBSC",
+ "name": "Barons Court",
+ "lines": [
+  "Piccadilly",
+  "District"
+ ],
+ "origin_latlon": [
+  51.506427,
+  -0.200473
+ ],
+ "platforms": [
+  {
+   "id": "940GZZLUBSC_ss_eastbound",
+   "scene": "ss_eastbound",
+   "origin_enu_m": [
+    -975.6707,
+    -1781.7699,
+    1.9
+   ],
+   "heading_rad": 3.119850231538021,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUBSC_ss_eastbound_piccadilly",
+   "scene": "ss_eastbound_piccadilly",
+   "origin_enu_m": [
+    -975.8215,
+    -1788.7083,
+    2.1
+   ],
+   "heading_rad": -0.021742422051771994,
+   "travel": "+x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUBSC_ss_westbound",
+   "scene": "ss_westbound",
+   "origin_enu_m": [
+    -975.8911,
+    -1791.9075,
+    2.3
+   ],
+   "heading_rad": 3.119850231538021,
+   "travel": "+x",
+   "platform_height_m": 0.55,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUBSC_ss_westbound_district",
+   "scene": "ss_westbound_district",
+   "origin_enu_m": [
+    -976.0646,
+    -1799.8857,
+    1.9
+   ],
+   "heading_rad": 6.261442885127814,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "ss_eastbound",
+   "title": "Eastbound platform, District line (north side of the north island)",
+   "file": "scenes/ss_eastbound.js",
+   "placed_by": "940GZZLUBSC_ss_eastbound",
+   "bytes": 564806
+  },
+  {
+   "id": "ss_eastbound_piccadilly",
+   "title": "Eastbound platform, Piccadilly line (south side of the north island)",
+   "file": "scenes/ss_eastbound_piccadilly.js",
+   "placed_by": "940GZZLUBSC_ss_eastbound_piccadilly",
+   "bytes": 525507
+  },
+  {
+   "id": "ss_westbound",
+   "title": "Westbound platform, Piccadilly line (north side of the south island)",
+   "file": "scenes/ss_westbound.js",
+   "placed_by": "940GZZLUBSC_ss_westbound",
+   "bytes": 529426
+  },
+  {
+   "id": "ss_westbound_district",
+   "title": "Westbound platform, District line (south side of the south island)",
+   "file": "scenes/ss_westbound_district.js",
+   "placed_by": "940GZZLUBSC_ss_westbound_district",
+   "bytes": 714076
+  },
+  {
+   "id": "link",
+   "title": "Platform stairs and rear landing above the railway",
+   "file": "scenes/link.js",
+   "placed_by": "940GZZLUBSC_ss_eastbound",
+   "bytes": 161329
+  },
+  {
+   "id": "street",
+   "title": "Station building and road bridge",
+   "file": "scenes/street.js",
+   "placed_by": "940GZZLUBSC_ss_eastbound",
+   "bytes": 146598
+  }
+ ]
+}

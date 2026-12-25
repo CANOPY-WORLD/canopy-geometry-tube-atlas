@@ -1,0 +1,688 @@
+{
+ "units": "metres and degrees",
+ "parameters": {
+  "station": {
+   "name": {
+    "value": "South Kensington",
+    "status": "inferred",
+    "basis": "Station name text, TfL station list"
+   },
+   "street_level": {
+    "value": 6.91,
+    "status": "inferred",
+    "basis": "Earlier model (surface level)"
+   }
+  },
+  "levels": {
+   "street_door": {
+    "value": 6.74,
+    "status": "inferred",
+    "basis": "Ground level at the entrance, earlier model converted to 6.74 m; the TfL level table gives 7 outside the station"
+   },
+   "surface_rail": {
+    "value": 0.0,
+    "status": "inferred",
+    "basis": "Sub-surface rail level: TfL level table 100.0 minus 100. Checked against two Environment Agency 1 m surveys (2017-2018, 2020): cutting ballast -0.05 to -0.26. Earlier model 3.49"
+   },
+   "piccadilly_eastbound_rail": {
+    "value": -10.9,
+    "status": "inferred",
+    "basis": "TfL level table (FOI-0493-2223) 89.1 minus 100, read as rail level; may be 0.75 out. Earlier model -21.85 with the eastbound below, which was reversed"
+   },
+   "piccadilly_westbound_rail": {
+    "value": -16.5,
+    "status": "inferred",
+    "basis": "TfL level table (FOI-0493-2223) 83.5 minus 100, read as rail level; may be 0.75 out. Earlier model -16.01 with the westbound above, which was reversed"
+   }
+  },
+  "track": {
+   "gauge": {
+    "value": 1.435,
+    "status": "inferred",
+    "basis": "Standard gauge 1.435 m between inner rail faces, used by the London Underground. The earlier model measured between rail centres"
+   },
+   "rail_height": {
+    "value": 0.145,
+    "status": "inferred",
+    "basis": "Common height of 95 lb bullhead rail, about 145 mm, for the deep platforms"
+   },
+   "rail_height_fb": {
+    "value": 0.159,
+    "status": "inferred",
+    "basis": "Common height of 113A flat-bottom rail, about 159 mm, for the sub-surface platforms; earlier model 0.160"
+   },
+   "positive_offset": {
+    "value": 0.406,
+    "status": "inferred",
+    "basis": "Positive rail centre to inner running rail face, about 16 in; within 6 mm of the earlier model"
+   },
+   "positive_top": {
+    "value": 0.076,
+    "status": "inferred",
+    "basis": "About 3 in above the running rail; earlier model 0.075"
+   },
+   "negative_top": {
+    "value": 0.038,
+    "status": "inferred",
+    "basis": "About 1.5 in above the running rail; earlier model 0.038"
+   },
+   "conductor_width": {
+    "value": 0.08,
+    "status": "inferred",
+    "basis": "Earlier model 0.08"
+   },
+   "insulator_pitch_deep": {
+    "value": 2.8,
+    "status": "inferred",
+    "basis": "Insulator spacing from the earlier model"
+   },
+   "insulator_pitch_shallow": {
+    "value": 2.25,
+    "status": "illustrative",
+    "basis": "One per three sleepers; the earlier model had no conductor rails on the sub-surface tracks"
+   },
+   "sleeper_pitch_deep": {
+    "value": 0.7,
+    "status": "inferred",
+    "basis": "Earlier model 0.70"
+   },
+   "sleeper_pitch_shallow": {
+    "value": 0.75,
+    "status": "inferred",
+    "basis": "Earlier model 0.75"
+   }
+  },
+  "deep": {
+   "platform_length": {
+    "value": 108,
+    "status": "inferred",
+    "basis": "Earlier model 108; a six-car 1973 stock train is 106.8 long"
+   },
+   "edge_y": {
+    "value": 1.42,
+    "status": "inferred",
+    "basis": "Platform edge to track centre, earlier model"
+   },
+   "floor_z": {
+    "value": 0.75,
+    "status": "inferred",
+    "basis": "Platform above rail, earlier model"
+   },
+   "tunnel_radius": {
+    "value": 3.25,
+    "status": "inferred",
+    "basis": "Platform tunnel inner radius, earlier model; early deep platform tunnels were commonly about 21 ft 2.5 in across (radius 3.23)"
+   },
+   "tunnel_cy": {
+    "value": 1.2,
+    "status": "inferred",
+    "basis": "Lateral position of the tunnel centre, earlier model"
+   },
+   "tunnel_cz": {
+    "value": 1.9,
+    "status": "inferred",
+    "basis": "Height of the tunnel centre, earlier model"
+   },
+   "tunnel_overrun": {
+    "value": 3,
+    "status": "inferred",
+    "basis": "Platform end to end wall, earlier model 57-54"
+   },
+   "running_radius": {
+    "value": 1.8,
+    "status": "inferred",
+    "basis": "Running tunnel inner radius, earlier model; early running tunnels were commonly about 11 ft 8.25 in across (radius 1.78)"
+   },
+   "running_cz": {
+    "value": 1.45,
+    "status": "inferred",
+    "basis": "Earlier model"
+   },
+   "running_length": {
+    "value": 7,
+    "status": "illustrative",
+    "basis": "Only a short length is modelled beyond the end wall, earlier model"
+   },
+   "ring_pitch": {
+    "value": 0.508,
+    "status": "inferred",
+    "basis": "One cast iron lining ring is about 20 in wide; the earlier model used 1.2 at the mouths only"
+   },
+   "tile_course": {
+    "value": 0.152,
+    "status": "illustrative",
+    "basis": "One tile course is about 6 in high"
+   },
+   "tile_length": {
+    "value": 0.46,
+    "status": "illustrative",
+    "basis": "Running bond; real tiles are shorter, lengthened here to save triangles. The earlier model used a texture"
+   },
+   "passages_x": {
+    "value": [
+     -28,
+     18
+    ],
+    "status": "illustrative",
+    "basis": "Passage centres, earlier model"
+   },
+   "passage_width": {
+    "value": 2.4,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "passage_end_y": {
+    "value": 11,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "name_pitch": {
+    "value": 24,
+    "status": "illustrative",
+    "basis": "Name sign spacing, earlier model"
+   },
+   "benches_x": {
+    "value": [
+     -44,
+     -22,
+     0,
+     23.5,
+     44
+    ],
+    "status": "illustrative",
+    "basis": "Pairs of benches, positions from the earlier model"
+   },
+   "light_pitch": {
+    "value": 2.38,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "cable_bracket_pitch": {
+    "value": 1.524,
+    "status": "illustrative",
+    "basis": "One bracket per three rings"
+   },
+   "cables": {
+    "value": 5,
+    "status": "illustrative",
+    "basis": "Cable count on the track-side wall; the earlier model had 3 at the mouths only"
+   }
+  },
+  "platform_edge": {
+   "coping": {
+    "value": 0.3,
+    "status": "inferred",
+    "basis": "Coping width, earlier model"
+   },
+   "coping_unit": {
+    "value": 0.9,
+    "status": "illustrative",
+    "basis": "Length of one coping block; a single strip in the earlier model"
+   },
+   "tactile": {
+    "value": 0.4,
+    "status": "inferred",
+    "basis": "Tactile block width 400 mm, earlier model"
+   },
+   "blister_pitch": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "About 67 mm in reality; enlarged to 100 mm with square studs to save triangles. The earlier model used a texture"
+   },
+   "yellow_line": {
+    "value": 0.1,
+    "status": "illustrative",
+    "basis": "Yellow line width; no separate line in the earlier model"
+   },
+   "gap_text_pitch": {
+    "value": 12,
+    "status": "illustrative",
+    "basis": "Spacing of the MIND THE GAP text"
+   },
+   "gap_text_cap": {
+    "value": 0.13,
+    "status": "illustrative",
+    "basis": "Letter height"
+   }
+  },
+  "rail_guard": {
+   "post_d": {
+    "value": 0.06,
+    "status": "inferred",
+    "basis": "End railing post diameter, matches the earlier model"
+   },
+   "rail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Rail diameter, matches the earlier model"
+   },
+   "height": {
+    "value": 1.1,
+    "status": "inferred",
+    "basis": "Matches the earlier model"
+   },
+   "mid": {
+    "value": 0.5,
+    "status": "inferred",
+    "basis": "Middle rail height, matches the earlier model"
+   },
+   "pitch": {
+    "value": 0.64,
+    "status": "inferred",
+    "basis": "Post spacing, matches the earlier model"
+   },
+   "handrail_d": {
+    "value": 0.05,
+    "status": "inferred",
+    "basis": "Stair and footbridge handrail diameter, matches the earlier model"
+   }
+  },
+  "shallow": {
+   "platform_length": {
+    "value": 124,
+    "status": "inferred",
+    "basis": "Earlier model 124; a seven-car S7 train is about 117.5 long"
+   },
+   "edge_y": {
+    "value": 1.56,
+    "status": "inferred",
+    "basis": "Earlier model"
+   },
+   "middle_y": {
+    "value": 7.589,
+    "status": "inferred",
+    "basis": "Island centreline, half of the 15.18 m track spacing, earlier model"
+   },
+   "floor_z": {
+    "value": 0.95,
+    "status": "inferred",
+    "basis": "Earlier model"
+   },
+   "track_length": {
+    "value": 140,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "wall_y": {
+    "value": -2.3,
+    "status": "inferred",
+    "basis": "Retaining wall face at the footbridge end, covered by the street, earlier model; the open section is in parameter group walls"
+   },
+   "pier_pitch": {
+    "value": 4.5,
+    "status": "illustrative",
+    "basis": "Brick pier spacing on the retaining wall; the wall is protected brickwork, pattern illustrative"
+   },
+   "course_pitch": {
+    "value": 0.225,
+    "status": "illustrative",
+    "basis": "One joint line per three brick courses; the wall is 6.7 m high and finer lines need too many parts"
+   },
+   "canopy_length": {
+    "value": 50,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "canopy_z": {
+    "value": 3.78,
+    "status": "illustrative",
+    "basis": "Underside of cornice, earlier model"
+   },
+   "column_pitch": {
+    "value": 8,
+    "status": "illustrative",
+    "basis": "Canopy column spacing, earlier model"
+   },
+   "name_pitch": {
+    "value": 20,
+    "status": "illustrative",
+    "basis": "Name sign spacing, earlier model"
+   }
+  },
+  "walls": {
+   "ss_westbound_line": {
+    "value": [
+     [
+      -70,
+      null
+     ],
+     [
+      -45,
+      null
+     ],
+     [
+      -45,
+      -15.5
+     ],
+     [
+      54,
+      -15.5
+     ],
+     [
+      54,
+      -13
+     ],
+     [
+      70,
+      -13
+     ]
+    ],
+    "status": "inferred",
+    "basis": "Retaining wall face on the westbound (south) side, [x along track, y across]. Re-measured from two Environment Agency surveys (2017-2018, 2020). null means the earlier model value shallow.wall_y, where the street covers the cutting and the trackside is not visible"
+   },
+   "ss_westbound_ground": {
+    "value": [
+     [
+      -2.26,
+      -0.46
+     ],
+     [
+      -2.5,
+      -0.2
+     ],
+     [
+      -3,
+      -0.15
+     ],
+     [
+      -4,
+      -0.07
+     ],
+     [
+      -5.5,
+      0
+     ],
+     [
+      -8,
+      0.05
+     ],
+     [
+      -15.5,
+      0.07
+     ]
+    ],
+    "status": "inferred",
+    "basis": "Ground between track and retaining wall, [distance from track centre, height above rail]; median of two ground surveys for x -42 to 52"
+   },
+   "ss_eastbound_line": {
+    "value": [
+     [
+      -70,
+      -5
+     ],
+     [
+      -49,
+      -5
+     ],
+     [
+      -49,
+      -8.5
+     ],
+     [
+      45,
+      -8.5
+     ],
+     [
+      45,
+      null
+     ],
+     [
+      70,
+      null
+     ]
+    ],
+    "status": "inferred",
+    "basis": "Retaining wall face on the eastbound (north) side, in the eastbound platform frame. Re-measured from two Environment Agency surveys (2017-2018, 2020). null means the earlier model value shallow.wall_y, where the street covers the cutting and the trackside is not visible"
+   },
+   "ss_eastbound_ground": {
+    "value": [
+     [
+      -2.26,
+      -0.46
+     ],
+     [
+      -2.5,
+      -0.13
+     ],
+     [
+      -3,
+      -0.09
+     ],
+     [
+      -4,
+      0.08
+     ],
+     [
+      -5,
+      0.31
+     ],
+     [
+      -7,
+      0.75
+     ],
+     [
+      -8.5,
+      1.1
+     ]
+    ],
+    "status": "inferred",
+    "basis": "As above; a gentle slope meets the wall on the north side"
+   }
+  },
+  "tile_ring": {
+   "on": {
+    "value": true,
+    "status": "inferred",
+    "basis": "Whether the deep platforms have coloured tile rings: a team member's report and a personal blog (plog.co.uk). Off at stations without a source"
+   },
+   "color": {
+    "value": "#23407f",
+    "status": "inferred",
+    "basis": "One colour: the blog describes the line colour, dark blue for the Piccadilly line; exact shade illustrative"
+   },
+   "pitch": {
+    "value": 3.4,
+    "status": "illustrative",
+    "basis": "No source for the spacing"
+   },
+   "width": {
+    "value": 0.304,
+    "status": "illustrative",
+    "basis": "No source for the width"
+   }
+  },
+  "link_deep": {
+   "corridor_x": {
+    "value": [
+     -30.5,
+     20.5
+    ],
+    "status": "illustrative",
+    "basis": "Ends of the lower cross passage, earlier model"
+   },
+   "corridor_y": {
+    "value": [
+     11,
+     15
+    ],
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "lane_offset": {
+    "value": 0.8,
+    "status": "illustrative",
+    "basis": "Escalator centres to shaft centreline, earlier model"
+   },
+   "lane_width": {
+    "value": 1.0,
+    "status": "inferred",
+    "basis": "Step width, earlier model"
+   },
+   "step_run": {
+    "value": 0.40105,
+    "status": "inferred",
+    "basis": "Earlier model 0.401; escalator treads are commonly about 0.40 deep"
+   },
+   "step_rise": {
+    "value": 0.231546,
+    "status": "inferred",
+    "basis": "Earlier model, 30 degree slope"
+   },
+   "flight_run": {
+    "value": 21.256,
+    "status": "illustrative",
+    "basis": "Horizontal length of one escalator with its landings, earlier model"
+   },
+   "steps": {
+    "value": 29,
+    "status": "inferred",
+    "basis": "Riser from the earlier model, 0.2315; step count computed from the corrected levels, 53 in the earlier model"
+   },
+   "gate_pitch": {
+    "value": 0.8,
+    "status": "illustrative",
+    "basis": "Gate aisle spacing, aligned to the two walking routes"
+   },
+   "gate_lanes": {
+    "value": 5,
+    "status": "illustrative",
+    "basis": "No gates in the earlier model"
+   },
+   "stair_risers": {
+    "value": 20,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "stair_run": {
+    "value": 5.716,
+    "status": "illustrative",
+    "basis": "Horizontal length of the street stairs, earlier model; riser computed from the entrance level"
+   },
+   "turn_x": {
+    "value": 0.39,
+    "status": "illustrative",
+    "basis": "Outward shift of the corner for people coming up from the lower escalators, clear of the handrail"
+   },
+   "turn_y": {
+    "value": 0.14,
+    "status": "illustrative",
+    "basis": "As above, other direction"
+   }
+  },
+  "link_shallow": {
+   "stair_risers": {
+    "value": 21,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "stair_width": {
+    "value": 2.4,
+    "status": "illustrative",
+    "basis": "Earlier model"
+   },
+   "deck_z": {
+    "value": 4.38,
+    "status": "inferred",
+    "basis": "Footbridge deck, earlier model; its underside must clear S stock"
+   },
+   "steps_y": {
+    "value": -1.7,
+    "status": "illustrative",
+    "basis": "Start of the steps from footbridge to street, 1.7 m from the track centre; the street is above the deck, while the earlier model went down 7 steps"
+   },
+   "steps_risers": {
+    "value": 14,
+    "status": "illustrative",
+    "basis": "Riser about 0.17 and tread about 0.28, close to the platform stairs"
+   }
+  },
+  "move": {
+   "westbound_ahead": {
+    "value": 21,
+    "status": "inferred",
+    "basis": "The westbound platform moves 21 m west along the track. This raises the curve radius beyond the platform from 40 m to 68 m and keeps the whole platform within 1.0 m of the OpenStreetMap line"
+   },
+   "westbound_north": {
+    "value": -5.07,
+    "status": "inferred",
+    "basis": "Lateral position after the 21 m move: the mean offset from the OpenStreetMap westbound line is 0"
+   },
+   "eastbound_north": {
+    "value": 5.47,
+    "status": "inferred",
+    "basis": "Eastbound platform not moved"
+   }
+  },
+  "edge_back": {
+   "length": {
+    "value": 5,
+    "status": "illustrative",
+    "basis": "The platform edge tapers over the last 5 m at the east end, the only place where car corners pass within 7 cm of the edge"
+   },
+   "by": {
+    "value": 0.05,
+    "status": "illustrative",
+    "basis": "A 5 cm taper; car corners cleared the edge by only 0.5 cm without it"
+   }
+  },
+  "tunnel_wider": {
+   "tight": {
+    "value": 0.15,
+    "status": "illustrative",
+    "basis": "Extra running tunnel radius beyond the end wall at the tighter east end, giving 1.95. The car body swings out by up to 0.24 m and needs 5 cm clearance, so at least 1.92"
+   },
+   "easy": {
+    "value": 0.05,
+    "status": "illustrative",
+    "basis": "Extra radius at the gentler west end of the westbound platform, giving 1.85. The car body swings out by up to 0.09 m, so at least 1.82"
+   }
+  },
+  "bend": {
+   "passage_end_y": {
+    "value": 4.8,
+    "status": "illustrative",
+    "basis": "Both westbound passages shorten from 11 m to 4.8 m so that passengers reach the corner in time"
+   },
+   "cross_depth": {
+    "value": 2.6,
+    "status": "illustrative",
+    "basis": "Cross passage width"
+   },
+   "gap": {
+    "value": 1.6,
+    "status": "illustrative",
+    "basis": "Distance from the passage opening to the corner; closer in, the view through the opening reaches past it"
+   },
+   "width": {
+    "value": 2.2,
+    "status": "illustrative",
+    "basis": "Opening width"
+   },
+   "height": {
+    "value": 2.35,
+    "status": "illustrative",
+    "basis": "Opening height"
+   },
+   "depth": {
+    "value": 3.4,
+    "status": "illustrative",
+    "basis": "Depth behind the opening"
+   },
+   "run": {
+    "value": 2.0,
+    "status": "illustrative",
+    "basis": "Length after the second corner; a dark panel closes the end"
+   },
+   "run_width": {
+    "value": 1.9,
+    "status": "illustrative",
+    "basis": "Width of the second section"
+   },
+   "towards": {
+    "value": 18.3,
+    "status": "inferred",
+    "basis": "Lower escalator position along the track in the westbound platform frame; corners and arrows point towards it"
+   }
+  }
+ }
+}

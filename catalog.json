@@ -1,0 +1,103 @@
+{
+ "crs": {
+  "type": "local east-north-up",
+  "units": "metres",
+  "origin_latlon": [
+   51.506427,
+   -0.200473
+  ],
+  "metres_per_degree_lon": 69288.23952559766,
+  "metres_per_degree_lat": 111319.49079327358,
+  "vertical": "Ordnance Datum Newlyn"
+ },
+ "stations": [
+  {
+   "id": "940GZZLUSKS",
+   "name": "South Kensington",
+   "lines": [
+    "Piccadilly",
+    "District",
+    "Circle"
+   ],
+   "path": "stations/940GZZLUSKS/",
+   "scenes": 7,
+   "scene_bytes": 5469835
+  },
+  {
+   "id": "940GZZLUKNB",
+   "name": "Knightsbridge",
+   "lines": [
+    "Piccadilly"
+   ],
+   "path": "stations/940GZZLUKNB/",
+   "scenes": 4,
+   "scene_bytes": 3004674
+  },
+  {
+   "id": "940GZZLUHPC",
+   "name": "Hyde Park Corner",
+   "lines": [
+    "Piccadilly"
+   ],
+   "path": "stations/940GZZLUHPC/",
+   "scenes": 4,
+   "scene_bytes": 3903392
+  },
+  {
+   "id": "940GZZLUGTR",
+   "name": "Gloucester Road",
+   "lines": [
+    "Piccadilly",
+    "District",
+    "Circle"
+   ],
+   "path": "stations/940GZZLUGTR/",
+   "scenes": 7,
+   "scene_bytes": 4681732
+  },
+  {
+   "id": "940GZZLUECT",
+   "name": "Earl's Court",
+   "lines": [
+    "Piccadilly",
+    "District"
+   ],
+   "path": "stations/940GZZLUECT/",
+   "scenes": 8,
+   "scene_bytes": 6123112
+  },
+  {
+   "id": "940GZZLUBSC",
+   "name": "Barons Court",
+   "lines": [
+    "Piccadilly",
+    "District"
+   ],
+   "path": "stations/940GZZLUBSC/",
+   "scenes": 6,
+   "scene_bytes": 2641742
+  },
+  {
+   "id": "940GZZLUHSD",
+   "name": "Hammersmith (District and Piccadilly lines)",
+   "lines": [
+    "Piccadilly",
+    "District"
+   ],
+   "path": "stations/940GZZLUHSD/",
+   "scenes": 6,
+   "scene_bytes": 2792063
+  },
+  {
+   "id": "940GZZLUTNG",
+   "name": "Turnham Green",
+   "lines": [
+    "Piccadilly",
+    "District"
+   ],
+   "path": "stations/940GZZLUTNG/",
+   "scenes": 6,
+   "scene_bytes": 2874217
+  }
+ ]
+}

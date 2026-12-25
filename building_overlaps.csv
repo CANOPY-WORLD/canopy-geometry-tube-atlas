@@ -1,0 +1,26 @@
+station,atlas_cell,atlas_id,overlap_m2,suggested_change,reason
+940GZZLUSKS,landmark,south_kensington_station,41,cut,Five cross walls and one floor slab cross the sub-surface tracks as low as 1.61 m above rail; open them where trains and passengers pass
+940GZZLUSKS,b_5_2,building_1169,38,hide,Stands in the station cutting
+940GZZLUSKS,b_5_2,building_1165,33,raise base to 6.4 m,Its base shows below the entrance paving
+940GZZLUBSC,b_3_2,building_831,427,hide,Same place as the modelled station building
+940GZZLUBSC,b_3_2,building_832,58,hide,Inside the modelled station building
+940GZZLUBSC,b_2_2,building_135,53,hide,Inside the station
+940GZZLUBSC,b_2_2,building_134,47,hide,Inside the station
+940GZZLUBSC,b_3_2,building_830,27,hide,Inside the station
+940GZZLUBSC,b_3_2,building_829,23,hide,Inside the station
+940GZZLUBSC,b_2_2,building_99,95,cut the rear room,1.3 m from the eastbound District line track centre
+940GZZLUGTR,b_5_2,building_733,2866,raise base to 7.4 m,Its base shows 5 cm below the deck above the platforms
+940GZZLUGTR,b_5_2,building_732,617,hide,Same place as the modelled station building and footbridge
+940GZZLUHSD,b_2_2,building_491,448,"cut, then raise the part above the tracks to 6.0 m",Its base is 4 cm above rail level
+940GZZLUHSD,landmark,hammersmith_broadway_centre,398,hide the station part only,The shopping centre above ground can stay
+940GZZLUTNG,b_0_2,building_836,597,hide,The eastbound canopy drawn as a solid block
+940GZZLUTNG,b_0_2,building_837,595,hide,The westbound canopy drawn as a solid block
+940GZZLUTNG,b_0_2,building_834,216,hide,Same place as the modelled station building
+940GZZLUTNG,b_0_2,building_835,40,hide,Inside the station
+940GZZLUTNG,b_0_2,building_833,18,hide,On the platform end and end wall
+940GZZLUECT,landmark,earls_court_station,2767,replace the eastern part only,Its walls cross four District line tracks; the Warwick Road part can stay
+940GZZLUECT,b_4_2,building_410,2,hide,Replaced by the plain blue kiosk
+940GZZLUECT,b_4_2,building_442,<1,cut two corners and extend the new wall to the ground,Above the real track west of platform 4
+940GZZLUECT,b_4_2,building_348,0,cut the strip beside the track,1.4 m from the real platform 1 track centre
+940GZZLUECT,b_4_2,building_405,0,"measure the track level, then raise the base",As low as 0.86 m above rail over the tracks 126 to 155 m east of the station
+940GZZLUKNB,b_6_3,building_970,45,remove the corner of the ground floor up to 14.81 m,Exit D stands inside its ground floor

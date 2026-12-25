@@ -1,0 +1,110 @@
+{
+ "id": "940GZZLUTNG",
+ "name": "Turnham Green",
+ "lines": [
+  "Piccadilly",
+  "District"
+ ],
+ "origin_latlon": [
+  51.506427,
+  -0.200473
+ ],
+ "platforms": [
+  {
+   "id": "940GZZLUTNG_ss_westbound",
+   "scene": "ss_westbound",
+   "origin_enu_m": [
+    -3715.4787,
+    -1267.6663,
+    10.9
+   ],
+   "heading_rad": 0.023183899109414874,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUTNG_ss_westbound_piccadilly",
+   "scene": "ss_westbound_piccadilly",
+   "origin_enu_m": [
+    -3715.6901,
+    -1258.5499,
+    10.9
+   ],
+   "heading_rad": -3.1184087544803782,
+   "travel": "+x",
+   "platform_height_m": 0.95,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUTNG_ss_eastbound",
+   "scene": "ss_eastbound",
+   "origin_enu_m": [
+    -3715.7697,
+    -1255.1176,
+    10.9
+   ],
+   "heading_rad": 0.023183899109415162,
+   "travel": "+x",
+   "platform_height_m": 0.95,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUTNG_ss_eastbound_district",
+   "scene": "ss_eastbound_district",
+   "origin_enu_m": [
+    -3715.9807,
+    -1246.0145,
+    10.9
+   ],
+   "heading_rad": 3.1647765526992084,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "ss_westbound",
+   "title": "Westbound platform, District line (platform 1, south side of the westbound island), and south parapet",
+   "file": "scenes/ss_westbound.js",
+   "placed_by": "940GZZLUTNG_ss_westbound",
+   "bytes": 666516
+  },
+  {
+   "id": "ss_westbound_piccadilly",
+   "title": "Westbound platform, Piccadilly line (platform 2, north side of the westbound island)",
+   "file": "scenes/ss_westbound_piccadilly.js",
+   "placed_by": "940GZZLUTNG_ss_westbound_piccadilly",
+   "bytes": 631820
+  },
+  {
+   "id": "ss_eastbound",
+   "title": "Eastbound platform, Piccadilly line (platform 3, south side of the eastbound island)",
+   "file": "scenes/ss_eastbound.js",
+   "placed_by": "940GZZLUTNG_ss_eastbound",
+   "bytes": 649855
+  },
+  {
+   "id": "ss_eastbound_district",
+   "title": "Eastbound platform, District line (platform 4, north side of the eastbound island), and northern bank",
+   "file": "scenes/ss_eastbound_district.js",
+   "placed_by": "940GZZLUTNG_ss_eastbound_district",
+   "bytes": 638051
+  },
+  {
+   "id": "link",
+   "title": "Platform stairs and the passage below the tracks",
+   "file": "scenes/link.js",
+   "placed_by": "940GZZLUTNG_ss_westbound",
+   "bytes": 171683
+  },
+  {
+   "id": "street",
+   "title": "Station building, ticket gates, pavement and the west end wall of the viaduct",
+   "file": "scenes/street.js",
+   "placed_by": "940GZZLUTNG_ss_westbound",
+   "bytes": 116292
+  }
+ ]
+}

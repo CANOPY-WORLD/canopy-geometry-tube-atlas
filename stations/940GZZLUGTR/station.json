@@ -1,0 +1,131 @@
+{
+ "id": "940GZZLUGTR",
+ "name": "Gloucester Road",
+ "lines": [
+  "Piccadilly",
+  "District",
+  "Circle"
+ ],
+ "origin_latlon": [
+  51.506427,
+  -0.200473
+ ],
+ "platforms": [
+  {
+   "id": "940GZZLUGTR_eastbound",
+   "scene": "eastbound",
+   "origin_enu_m": [
+    1158.4431,
+    -1329.3782,
+    -12.6
+   ],
+   "heading_rad": 2.8074132558848364,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUGTR_westbound",
+   "scene": "westbound",
+   "origin_enu_m": [
+    1155.2287,
+    -1338.6361,
+    -12.6
+   ],
+   "heading_rad": 5.9490059094746295,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUGTR_ss_circle_westbound",
+   "scene": "ss_circle_westbound",
+   "origin_enu_m": [
+    1162.9618,
+    -1318.9559,
+    0
+   ],
+   "heading_rad": 5.958232775128794,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUGTR_ss_district_westbound",
+   "scene": "ss_district_westbound",
+   "origin_enu_m": [
+    1161.8763,
+    -1322.178,
+    0
+   ],
+   "heading_rad": 2.8166401215390007,
+   "travel": "+x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  },
+  {
+   "id": "940GZZLUGTR_ss_eastbound",
+   "scene": "ss_eastbound",
+   "origin_enu_m": [
+    1165.9719,
+    -1310.0211,
+    0
+   ],
+   "heading_rad": 2.8166401215390007,
+   "travel": "-x",
+   "platform_height_m": 0.95,
+   "train_profile": "sub-surface"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "eastbound",
+   "title": "Eastbound platform, Piccadilly line",
+   "file": "scenes/eastbound.js",
+   "placed_by": "940GZZLUGTR_eastbound",
+   "bytes": 1450038
+  },
+  {
+   "id": "westbound",
+   "title": "Westbound platform, Piccadilly line",
+   "file": "scenes/westbound.js",
+   "placed_by": "940GZZLUGTR_westbound",
+   "bytes": 1402857
+  },
+  {
+   "id": "ss_circle_westbound",
+   "title": "Westbound platform, Circle line (south side of the island)",
+   "file": "scenes/ss_circle_westbound.js",
+   "placed_by": "940GZZLUGTR_ss_circle_westbound",
+   "bytes": 487379
+  },
+  {
+   "id": "ss_district_westbound",
+   "title": "Westbound platform, District line (platform 1, by the south wall)",
+   "file": "scenes/ss_district_westbound.js",
+   "placed_by": "940GZZLUGTR_ss_district_westbound",
+   "bytes": 571227
+  },
+  {
+   "id": "ss_eastbound",
+   "title": "Eastbound platform, District and Circle lines (north side of the island), and the disused platform",
+   "file": "scenes/ss_eastbound.js",
+   "placed_by": "940GZZLUGTR_ss_eastbound",
+   "bytes": 579568
+  },
+  {
+   "id": "link",
+   "title": "Platform stairs, footbridge and street stairs",
+   "file": "scenes/link.js",
+   "placed_by": "940GZZLUGTR_ss_eastbound",
+   "bytes": 91469
+  },
+  {
+   "id": "street",
+   "title": "Station building and forecourt",
+   "file": "scenes/street.js",
+   "placed_by": "940GZZLUGTR_ss_eastbound",
+   "bytes": 99194
+  }
+ ]
+}

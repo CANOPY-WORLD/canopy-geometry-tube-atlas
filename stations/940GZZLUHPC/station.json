@@ -1,0 +1,69 @@
+{
+ "id": "940GZZLUHPC",
+ "name": "Hyde Park Corner",
+ "lines": [
+  "Piccadilly"
+ ],
+ "origin_latlon": [
+  51.506427,
+  -0.200473
+ ],
+ "platforms": [
+  {
+   "id": "940GZZLUHPC_eastbound",
+   "scene": "eastbound",
+   "origin_enu_m": [
+    3187.1885,
+    -406.2161,
+    -11.1
+   ],
+   "heading_rad": -2.9114622133971118,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  },
+  {
+   "id": "940GZZLUHPC_westbound",
+   "scene": "westbound",
+   "origin_enu_m": [
+    3190.6932,
+    -421.1756,
+    -11.1
+   ],
+   "heading_rad": 0.23013044019268092,
+   "travel": "-x",
+   "platform_height_m": 0.75,
+   "train_profile": "deep tube"
+  }
+ ],
+ "scenes": [
+  {
+   "id": "eastbound",
+   "title": "Eastbound platform, Piccadilly line",
+   "file": "scenes/eastbound.js",
+   "placed_by": "940GZZLUHPC_eastbound",
+   "bytes": 1407817
+  },
+  {
+   "id": "westbound",
+   "title": "Westbound platform, Piccadilly line",
+   "file": "scenes/westbound.js",
+   "placed_by": "940GZZLUHPC_westbound",
+   "bytes": 1394945
+  },
+  {
+   "id": "link",
+   "title": "Hall between the platforms, escalators, underground ticket hall and street stairs",
+   "file": "scenes/link.js",
+   "placed_by": "940GZZLUHPC_eastbound",
+   "bytes": 1007286
+  },
+  {
+   "id": "street",
+   "title": "Street entrance",
+   "file": "scenes/street.js",
+   "placed_by": "940GZZLUHPC_eastbound",
+   "bytes": 93344
+  }
+ ]
+}
