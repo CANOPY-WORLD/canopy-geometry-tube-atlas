@@ -11,8 +11,8 @@ station,atlas_cell,atlas_id,overlap_m2,suggested_change,reason
 940GZZLUBSC,b_2_2,building_99,95,cut the rear room,1.3 m from the eastbound District line track centre
 940GZZLUGTR,b_5_2,building_733,2866,raise base to 7.4 m,Its base shows 5 cm below the deck above the platforms
 940GZZLUGTR,b_5_2,building_732,617,hide,Same place as the modelled station building and footbridge
-940GZZLUHSD,b_2_2,building_491,448,"cut, then raise the part above the tracks to 6.0 m",Its base is 4 cm above rail level
-940GZZLUHSD,landmark,hammersmith_broadway_centre,398,hide the station part only,The shopping centre above ground can stay
+940GZZLUHSD,b_2_2,building_491,451,"cut, then raise the part above the tracks to 6.0 m",Its base is 4 cm above rail level
+940GZZLUHSD,landmark,hammersmith_broadway_centre,394,hide the station part only,The shopping centre above ground can stay
 940GZZLUTNG,b_0_2,building_836,597,hide,The eastbound canopy drawn as a solid block
 940GZZLUTNG,b_0_2,building_837,595,hide,The westbound canopy drawn as a solid block
 940GZZLUTNG,b_0_2,building_834,216,hide,Same place as the modelled station building

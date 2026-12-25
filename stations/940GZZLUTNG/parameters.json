@@ -928,33 +928,29 @@
     "value": [
      [
       -75.5,
-      27.2
+      31.2
      ],
      [
       -75.5,
-      30.4
-     ],
-     [
-      -75.5,
-      33
+      32.5
      ]
     ],
     "status": "illustrative",
-    "basis": "Bollards"
+    "basis": "Bollards, placed against OpenStreetMap: at least 3 m from carriageway centrelines and 1 m from footway centrelines"
    },
    "lamps": {
     "value": [
      [
-      -75.4,
-      25.2
+      -69.2,
+      25.0
      ],
      [
       -75.4,
-      35.4
+      33.9
      ]
     ],
     "status": "illustrative",
-    "basis": "Street lamps"
+    "basis": "Street lamps, placed against OpenStreetMap: at least 3 m from carriageway centrelines and 1 m from footway centrelines"
    },
    "bin": {
     "value": [

@@ -53,17 +53,17 @@
   },
   {
    "id": "link",
-   "title": "Hall between the platforms, escalators, underground ticket hall and street stairs",
+   "title": "Hall between the platforms, escalators, underground ticket hall, and passage and stairs to exit A",
    "file": "scenes/link.js",
    "placed_by": "940GZZLUHPC_eastbound",
-   "bytes": 1007286
+   "bytes": 1072801
   },
   {
    "id": "street",
-   "title": "Street entrance",
+   "title": "Exit A at street level",
    "file": "scenes/street.js",
    "placed_by": "940GZZLUHPC_eastbound",
-   "bytes": 93344
+   "bytes": 116965
   }
  ]
 }

@@ -14,11 +14,11 @@
    "id": "940GZZLUHSD_ss_northbound",
    "scene": "ss_northbound",
    "origin_enu_m": [
-    -1584.4552,
-    -1600.1818,
+    -1586.4004,
+    -1601.0166,
     0.9
    ],
-   "heading_rad": 5.293247582167737,
+   "heading_rad": 5.262180721,
    "travel": "-x",
    "platform_height_m": 0.95,
    "train_profile": "sub-surface"
@@ -27,11 +27,11 @@
    "id": "940GZZLUHSD_ss_northbound_piccadilly",
    "scene": "ss_northbound_piccadilly",
    "origin_enu_m": [
-    -1576.4973,
-    -1594.9582,
+    -1578.2841,
+    -1596.0427,
     0.9
    ],
-   "heading_rad": 2.151654928577944,
+   "heading_rad": 2.120588068,
    "travel": "+x",
    "platform_height_m": 0.95,
    "train_profile": "deep tube"
@@ -40,11 +40,11 @@
    "id": "940GZZLUHSD_ss_southbound",
    "scene": "ss_southbound",
    "origin_enu_m": [
-    -1572.4248,
-    -1592.285,
+    -1574.1305,
+    -1593.4973,
     0.9
    ],
-   "heading_rad": -0.9899377250118491,
+   "heading_rad": -1.021004586,
    "travel": "+x",
    "platform_height_m": 0.95,
    "train_profile": "deep tube"
@@ -53,11 +53,11 @@
    "id": "940GZZLUHSD_ss_southbound_district",
    "scene": "ss_southbound_district",
    "origin_enu_m": [
-    -1564.6627,
-    -1587.19,
+    -1566.2139,
+    -1588.6459,
     0.9
    ],
-   "heading_rad": 2.151654928577944,
+   "heading_rad": 2.120588068,
    "travel": "-x",
    "platform_height_m": 0.95,
    "train_profile": "sub-surface"
@@ -97,14 +97,14 @@
    "title": "Platform stairs, concourse and the covered sections at both ends",
    "file": "scenes/link.js",
    "placed_by": "940GZZLUHSD_ss_northbound",
-   "bytes": 117661
+   "bytes": 117679
   },
   {
    "id": "street",
    "title": "Ticket gates, passage and street front",
    "file": "scenes/street.js",
    "placed_by": "940GZZLUHSD_ss_northbound",
-   "bytes": 74324
+   "bytes": 74691
   }
  ]
 }

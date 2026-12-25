@@ -597,11 +597,11 @@
    },
    "opening_y": {
     "value": [
-     -9.2,
-     -3.9
+     -9.379,
+     -4.079
     ],
     "status": "illustrative",
-    "basis": "Passage opening in the west concourse wall, following the walking routes"
+    "basis": "Passage opening in the west concourse wall, following the walking routes; recalculated after the station was shifted and turned, because the passage stays in place"
    },
    "out_y": {
     "value": 0.4,
@@ -655,20 +655,20 @@
    "at": {
     "value": [
      -70,
-     -6.56
+     -6.7389
     ],
     "status": "inferred",
-    "basis": "Start of the passage at the west concourse wall opening, following the walking routes"
+    "basis": "Start of the passage at the west concourse wall opening, following the walking routes; recalculated after the station was shifted and turned, because the passage stays in place"
    },
    "yaw": {
-    "value": 188.92,
+    "value": 190.7,
     "status": "inferred",
-    "basis": "Passage direction, following the walking routes"
+    "basis": "Passage direction, following the walking routes; recalculated after the station was shifted and turned, because the passage stays in place"
    },
    "length": {
-    "value": 47.3,
+    "value": 46.7483,
     "status": "inferred",
-    "basis": "Passage length, following the walking routes"
+    "basis": "Passage length, following the walking routes; recalculated after the station was shifted and turned, because the passage stays in place"
    },
    "width": {
     "value": 5.0,
