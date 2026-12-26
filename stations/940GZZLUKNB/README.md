@@ -31,6 +31,7 @@ Metres above Ordnance Datum.
 - Ticket hall columns, gate numbers and furnishings, and the widths of the passages and stairs, are illustrative.
 - The running tunnels are 5 and 15 cm wider in radius and the westbound edge steps back 5 cm at the approach end, to clear trains on tight curves.
 - Mapped footways 183454772 and 746253538 cross the exit D structure.
+- The ticket gates are about 9 m from the mapped gates.
 - The platforms and tracks are straight and level. Where the real alignment curves or slopes, the model departs from it.
 - Glass is opaque because the scene commands have no transparency.
 - Sign wording, display times, advertisements and shopfronts are illustrative.

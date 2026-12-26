@@ -385,35 +385,130 @@
     "status": "illustrative",
     "basis": "Gate aisle spacing, as at South Kensington"
    },
-   "subway_length": {
-    "value": 3,
-    "status": "illustrative",
-    "basis": "Short passage from ticket hall to street stairs"
-   },
    "subway_height": {
     "value": 2.6,
     "status": "illustrative",
     "basis": "Passage headroom"
    },
+   "street_things": {
+    "value": {
+     "bollards": [
+      [
+       -4.6,
+       -9.5
+      ],
+      [
+       -4.55,
+       -5.5
+      ],
+      [
+       -4.25,
+       -3.2
+      ]
+     ],
+     "lamp": [
+      -4.5,
+      -7.5
+     ],
+     "bin": [
+      -3.55,
+      0.9
+     ],
+     "finger": [
+      -2.85,
+      2.6
+     ]
+    },
+    "status": "illustrative",
+    "basis": "Bollards, street lamp, litter bin and finger post, measured from the stair head: first number north, second number west. At least 3 m from carriageway centrelines and 1 m from footway centrelines"
+   },
    "street_half": {
     "value": 2,
     "status": "illustrative",
-    "basis": "Half width of the street stairs"
+    "basis": "Half width of the opening in the east wall of the ticket hall. The passage and stairs use exit_half"
    },
    "street_risers": {
     "value": 28,
     "status": "inferred",
-    "basis": "Step count from the 4.56 m rise between ticket hall and street, riser 0.163"
+    "basis": "Two flights of 14 steps, from the step_count of OpenStreetMap ways 252596613, 569339607 and 569339605 (the two flights and landing of exit A); riser 0.146"
    },
    "street_tread": {
-    "value": 0.3,
-    "status": "illustrative",
-    "basis": "Tread depth"
+    "value": 0.272,
+    "status": "inferred",
+    "basis": "Tread depth: mapped flight lengths of 3.80 and 3.91 m divided by 14"
    },
    "street_landing": {
-    "value": 1.5,
+    "value": 1.65,
+    "status": "inferred",
+    "basis": "Landing length, OpenStreetMap ways 252596613, 569339607 and 569339605 (the two flights and landing of exit A)"
+   },
+   "exit_top": {
+    "value": -123.0,
+    "status": "inferred",
+    "basis": "Stair head, 123.0 m east of the platform centre. Top of OpenStreetMap ways 252596613, 569339607 and 569339605 (the two flights and landing of exit A); the stairwell in both terrain surveys also reaches street level here"
+   },
+   "exit_axis": {
+    "value": -4.45,
+    "status": "inferred",
+    "basis": "Stair centreline, 4.45 m north in the eastbound platform frame. The stairwell centre is at -4.25 and -4.66 in two Environment Agency 1 m terrain surveys; the mapped line runs from -3.4 to -4.4"
+   },
+   "exit_half": {
+    "value": 1.2,
+    "status": "inferred",
+    "basis": "Clear half width of the passage and stairs. The total is 3.0 m including both walls, from the stairwell width in two Environment Agency 1 m terrain surveys (3.2 to 4.1 m, which a 1 m grid overstates)"
+   },
+   "exit_wall": {
+    "value": 0.3,
     "status": "illustrative",
-    "basis": "Landing length"
+    "basis": "Wall thickness of the passage, stairs and street parapet"
+   },
+   "exit_street": {
+    "value": 15.65,
+    "status": "inferred",
+    "basis": "Street level at the stair head: 15.45 to 15.7 in two Environment Agency 1 m terrain surveys"
+   },
+   "exit_street_slope": {
+    "value": 0.037,
+    "status": "inferred",
+    "basis": "Rise of the street per metre east of the stair head: 15.65 at -123 and about 16.05 at -134 in two Environment Agency 1 m terrain surveys"
+   },
+   "exit_floor": {
+    "value": 11.55,
+    "status": "inferred",
+    "basis": "Floor level at the stair foot. The landing reads 13.5 to 13.6 m in the terrain data; the lower flight is worked out from the step count and was not measured directly"
+   },
+   "exit_open_back": {
+    "value": -130.9,
+    "status": "inferred",
+    "basis": "East end of the open stairwell, which starts at about -131 in two Environment Agency 1 m terrain surveys"
+   },
+   "exit_corridor": {
+    "value": -134.0,
+    "status": "inferred",
+    "basis": "Centreline of the northward passage. OpenStreetMap way 252596616 is at -133.5 to -133.8; moved 0.2 to 0.5 m east to clear the stair foot"
+   },
+   "exit_ramp": {
+    "value": 3.0,
+    "status": "illustrative",
+    "basis": "Length of the ramp from the ticket hall floor at 11.44 m up to 11.55 m, gradient 3.7%"
+   },
+   "exit_pave": {
+    "value": [
+     -5.6,
+     4.15,
+     -11.6,
+     4.0
+    ],
+    "status": "illustrative",
+    "basis": "Paving edges from the stair head: south, north, east, west. The south edge stays outside the Knightsbridge carriageway (ways 1055437216 and 239015157)"
+   },
+   "exit_kerb": {
+    "value": [
+     -2.98,
+     0.143
+    ],
+    "status": "inferred",
+    "basis": "From 2.98 m east of the stair head the south kerb turns north by 0.143 m per metre, following OpenStreetMap way 239015157; its outer edge is about 1.7 m from the lane centreline"
    }
   }
  }

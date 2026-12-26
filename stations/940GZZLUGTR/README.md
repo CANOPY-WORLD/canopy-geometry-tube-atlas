@@ -38,6 +38,7 @@ Metres above Ordnance Datum.
 - Sub-surface rail level was checked at the west end only. Deep rail level has a single source.
 - The disused platform is sourced, its width is illustrative and its artwork is not drawn.
 - Ring spacing (3.4 m) and width (0.3 m) are illustrative. The dark green wall band is not modelled separately.
+- The two stairs to the sub-surface platforms are about 5 m from their mapped positions.
 - The platforms and tracks are straight and level. Where the real alignment curves or slopes, the model departs from it.
 - Glass is opaque because the scene commands have no transparency.
 - Sign wording, display times, advertisements and shopfronts are illustrative.

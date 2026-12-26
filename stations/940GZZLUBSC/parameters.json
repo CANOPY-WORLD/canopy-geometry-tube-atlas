@@ -536,16 +536,16 @@
    },
    "road": {
     "value": [
-     -90.3,
-     -80.5
+     -96.5,
+     -88.5
     ],
-    "status": "illustrative",
-    "basis": "Both edges of the Gliddon Road carriageway"
+    "status": "inferred",
+    "basis": "Both edges of the Gliddon Road carriageway. Two terrain surveys show the bridge deck from -98.3 to -84.5, and the OpenStreetMap centreline is at about -92.5. The method is uncertain by about 1 m. The 8 m width is inferred."
    },
    "pave_end": {
-    "value": -93.5,
-    "status": "illustrative",
-    "basis": "Outer edge of the opposite pavement"
+    "value": -97.93,
+    "status": "inferred",
+    "basis": "Outer edge of the eastern pavement; the bridge parapet is at -98.1. Two terrain surveys show the bridge deck from -98.3 to -84.5, and the OpenStreetMap centreline is at about -92.5. The method is uncertain by about 1 m."
    },
    "south_end": {
     "value": 35.28,
@@ -576,46 +576,46 @@
    "bollards": {
     "value": [
      [
-      -80,
+      -88,
       -4.72
      ],
      [
-      -80,
+      -88,
       -0.72
      ],
      [
-      -80,
+      -88,
       25.28
      ],
      [
-      -80,
-      29.28
+      -88,
+      28.5
      ]
     ],
     "status": "illustrative",
-    "basis": "Bollards"
+    "basis": "Bollards, moved east with the kerb; at least 3 m from carriageway centrelines and 1 m from footway centrelines"
    },
    "lamps": {
     "value": [
      [
-      -79.8,
+      -87.8,
       2.28
      ],
      [
-      -79.8,
-      32.28
+      -87.8,
+      27.3
      ]
     ],
     "status": "illustrative",
-    "basis": "Street lamps"
+    "basis": "Street lamps, moved east with the kerb; at least 3 m from carriageway centrelines and 1 m from footway centrelines"
    },
    "bin": {
     "value": [
-     -73.2,
-     31.78
+     -87.75,
+     22.6
     ],
     "status": "illustrative",
-    "basis": "Litter bins"
+    "basis": "Litter bin, moved east with the kerb; at least 3 m from carriageway centrelines and 1 m from footway centrelines"
    },
    "sign": {
     "value": [
@@ -624,6 +624,11 @@
     ],
     "status": "illustrative",
     "basis": "Station sign"
+   },
+   "abutment_far": {
+    "value": 21.85,
+    "status": "inferred",
+    "basis": "Inner face of the south abutment at its east end. The track curves south and the abutment follows it, about 2.3 m from the westbound District line track. A straight abutment would touch train corners"
    }
   }
  }

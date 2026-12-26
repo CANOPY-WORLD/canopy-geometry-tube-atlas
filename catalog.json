@@ -41,7 +41,7 @@
    ],
    "path": "stations/940GZZLUHPC/",
    "scenes": 4,
-   "scene_bytes": 3903392
+   "scene_bytes": 3992528
   },
   {
    "id": "940GZZLUGTR",
@@ -64,7 +64,7 @@
    ],
    "path": "stations/940GZZLUECT/",
    "scenes": 8,
-   "scene_bytes": 6123112
+   "scene_bytes": 6122485
   },
   {
    "id": "940GZZLUBSC",
@@ -75,7 +75,7 @@
    ],
    "path": "stations/940GZZLUBSC/",
    "scenes": 6,
-   "scene_bytes": 2641742
+   "scene_bytes": 2661285
   },
   {
    "id": "940GZZLUHSD",
@@ -86,7 +86,7 @@
    ],
    "path": "stations/940GZZLUHSD/",
    "scenes": 6,
-   "scene_bytes": 2792063
+   "scene_bytes": 2792448
   },
   {
    "id": "940GZZLUTNG",
@@ -97,7 +97,7 @@
    ],
    "path": "stations/940GZZLUTNG/",
    "scenes": 6,
-   "scene_bytes": 2874217
+   "scene_bytes": 2874190
   }
  ]
 }

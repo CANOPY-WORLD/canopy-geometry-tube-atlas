@@ -1251,6 +1251,14 @@
     ],
     "status": "illustrative",
     "basis": "Blue kiosk by the entrance: [centre x, centre y, side, height]. Base-map building_410 is centred on (94.37, 1.96) and 1.5 m square; moved 0.17 m into the pavement and reduced to 1.3 m, 0.2 m from the black railings; size and height illustrative"
+   },
+   "rail_gap": {
+    "value": [
+     7.4,
+     10.6
+    ],
+    "status": "inferred",
+    "basis": "Gap in the pavement guard railing at footway 833168057, which OpenStreetMap draws from the entrance to the road, crossing at y = 9.4"
    }
   },
   "bridge": {

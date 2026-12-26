@@ -34,6 +34,8 @@ Metres above Ordnance Datum.
 - The retaining walls differ from the ground data by more than 3 m at 8 of the compared sections.
 - Some gaps a few millimetres wide remain in the deep level linings and show only at grazing angles.
 - The arcade shops overlap the mapped pedestrian way 389420701.
+- The two stairs from the sub-surface level to the street are about 16 m from the mapped stairs and face a different way.
+- The foot of the stair to the sub-surface platform is about 4 m from its mapped position.
 - The platforms and tracks are straight and level. Where the real alignment curves or slopes, the model departs from it.
 - Glass is opaque because the scene commands have no transparency.
 - Sign wording, display times, advertisements and shopfronts are illustrative.
