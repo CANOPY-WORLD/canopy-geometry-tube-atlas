@@ -1,0 +1,301 @@
+{
+  "schema": "tube-atlas-motion/1",
+  "base": {
+    "repository": "CANOPY-WORLD/canopy-geometry-tube-atlas",
+    "commit": "e82d8356e13c39708aaab87a6e8df58d6f7f8038",
+    "file": "files.csv",
+    "sha256": "aad11bab69f374b5c554f0df78b5e73fa77b114df90f34ad61b5bf12bb9719f3",
+    "file_count": 79,
+    "bytes": 31850066
+  },
+  "crs": {
+    "type": "local east-north-up",
+    "units": "metres",
+    "origin_latlon": [
+      51.506427,
+      -0.200473
+    ],
+    "metres_per_degree_lon": 69288.23952559766,
+    "metres_per_degree_lat": 111319.49079327358,
+    "vertical": "Ordnance Datum Newlyn"
+  },
+  "time": "seconds of the model service day",
+  "source": {
+    "repository": "CANOPY-WORLD/canopy-scenario-london-tube",
+    "commit": "23e0be682bd4566d3021a088452212ca27f07e54",
+    "snapshot": "snapshots/london-tube-single-entry-006",
+    "manifest_sha256": "24cafe14a302be2437ed7ca73c47bb99509f16b92b6ae6f867306f3b1c94e897",
+    "service": {
+      "path": "tour/data/service.json.gz",
+      "bytes": 846727,
+      "sha256": "ae699576ff62125d557290dcb8bbfdd11b1a2d29027121fe970aeed6d41fecce",
+      "decoded_sha256": "62412313c1938f4fe295c2667dfe95439a6b04327621f9cb187ceabee0950dd5",
+      "source_blob": "a021eb8c86965b457a5eec55c93a0188b5fb7aa6"
+    },
+    "trains": {
+      "deep": {
+        "path": "tour/models/c5a9c7f75bda42a5e86a3bf96c65db78f3fff4c97d500236bc028c2391d30983.glb.gz",
+        "bytes": 572354,
+        "sha256": "8db08ed6f599b61f146aad48ec474d54fe7e037627fd8d1ada7410d59cce84a3",
+        "decoded_sha256": "c5a9c7f75bda42a5e86a3bf96c65db78f3fff4c97d500236bc028c2391d30983",
+        "source_blob": "9f301d7ee020f6fa86935665947b6dce229f25bc"
+      },
+      "sub": {
+        "path": "tour/models/fd5eabd8129a378792c18adcac5ef53f8dd41e30680548c775b6549ac5a13d73.glb.gz",
+        "bytes": 87239,
+        "sha256": "cc600dc8393e497c6b7b3063e7747071a08dd24e5e27cd7107a09fb05a06ca4a",
+        "decoded_sha256": "fd5eabd8129a378792c18adcac5ef53f8dd41e30680548c775b6549ac5a13d73",
+        "source_blob": "c294cefda37ee7aa79b70d3b8a86f9da46bc5558"
+      }
+    },
+    "original": {
+      "repository": "https://github.com/SRST-by722/london-tube-walk-preview",
+      "commit": "57f0d341270199a05de1373271496bb1787a0a83",
+      "source_map": "source-map.json"
+    }
+  },
+  "stations": [
+    {
+      "station": "940GZZLUBSC",
+      "name": "Barons Court",
+      "base_station_sha256": "dd85de001f6807697f15d7341f4f4b5340367a847a7ac15f0e0edcc303dd7457",
+      "routes": {
+        "path": "940GZZLUBSC/routes.json.gz",
+        "bytes": 21295,
+        "sha256": "1db5b3fa949d48716f64a3577786f207e5c3c9329847eb503eedba015f0203b4",
+        "decoded_sha256": "a4bf7213a4c9aee88fe0b2583f57fb57c65f5fa66470122bbc532dfde8f69ad9"
+      },
+      "counts": {
+        "platforms": 4,
+        "routes": 6,
+        "calls": 107,
+        "passenger_records": 0,
+        "boarding": 0,
+        "alighting": 0
+      }
+    },
+    {
+      "station": "940GZZLUECT",
+      "name": "Earl's Court",
+      "base_station_sha256": "ff342f9c5f79607343a5dcd53c774db9dd9c534ce5fc4f5c24966c2bbacd87a6",
+      "routes": {
+        "path": "940GZZLUECT/routes.json.gz",
+        "bytes": 36957,
+        "sha256": "38412f41580bd22c93db20fc7e43128d032b568f7e75e1e78a6f88b7f4928163",
+        "decoded_sha256": "694b6d94fce6e4040eec01ec78f4307617be39a7dfca9ca87c09f15f7f7825dc"
+      },
+      "passengers": {
+        "path": "940GZZLUECT/passengers.json.gz",
+        "bytes": 459325,
+        "sha256": "73a2d2876df7d9c9e97a87f2264b77af1265df6ef4b02d68407b9ff1453ae977",
+        "decoded_sha256": "2d01fa10855f6f8ae7f6c73cb790a81a7eae70ce9df7c7c58f04e75e783702ab"
+      },
+      "passenger_source": {
+        "path": "tour/passengers/940GZZLUECT.json.gz",
+        "bytes": 386093,
+        "sha256": "cd5917afc59297feefd199cf8dce2241bef0043aa0e414453e4f4a7fab1bdd92",
+        "decoded_sha256": "b7ecda2f71e70f734609e45019639959cafd1c426a32910690bf88a1f0350360",
+        "source_blob": "610b4dcd0719b471cce8073409769ca7b464af1f"
+      },
+      "counts": {
+        "platforms": 6,
+        "routes": 10,
+        "calls": 153,
+        "passenger_records": 3449,
+        "boarding": 1762,
+        "alighting": 1687
+      }
+    },
+    {
+      "station": "940GZZLUGTR",
+      "name": "Gloucester Road",
+      "base_station_sha256": "14d0d528bd642470f7b9c3c6fb68358b04e8c832e700524ed360ea211b03f9b6",
+      "routes": {
+        "path": "940GZZLUGTR/routes.json.gz",
+        "bytes": 35155,
+        "sha256": "f3fb53463d73bc939e76fb955fbbd958a505eee465eb95d1378cd6ce2630bb50",
+        "decoded_sha256": "41e10f1280eaedb334dbadf53cbf9dc8845fdae218dbc5b7915d1716c9e601bd"
+      },
+      "counts": {
+        "platforms": 5,
+        "routes": 10,
+        "calls": 153,
+        "passenger_records": 0,
+        "boarding": 0,
+        "alighting": 0
+      }
+    },
+    {
+      "station": "940GZZLUHPC",
+      "name": "Hyde Park Corner",
+      "base_station_sha256": "f225a236c6169226897793521997b87afa0f3ff17690801a9c7ca05ace6460a0",
+      "routes": {
+        "path": "940GZZLUHPC/routes.json.gz",
+        "bytes": 10373,
+        "sha256": "12a90da8fa38bfc971baf4cbab4c64382cae4f928ff016631d1e2cfe44ebd44c",
+        "decoded_sha256": "a50dd8a330341ed9f59fd9d45cda2c07f2b87b0495e668e49315e01fa8cea019"
+      },
+      "passengers": {
+        "path": "940GZZLUHPC/passengers.json.gz",
+        "bytes": 54210,
+        "sha256": "5a4edbe4f88597aa23b01df9d7e59cca8940a020a78fe919322e07f7ae3d17df",
+        "decoded_sha256": "66242af01e0ced81a01f4e4947829688e547a980bf7e88ebebfa317af9bc6504"
+      },
+      "passenger_source": {
+        "path": "tour/passengers/940GZZLUHPC.json.gz",
+        "bytes": 54667,
+        "sha256": "9c39557fd8e502c91a2b7cc5ebb8fbc0cc4158bcfefab563e84611bb0bbec8e2",
+        "decoded_sha256": "3d4d3c938abaf570bc2f903fca5e85c4758bfcabb3eb7d7ca12ff538453b27ca",
+        "source_blob": "cc5b455eb05ac90c188d2bf3d9ead70cd283ff8f"
+      },
+      "counts": {
+        "platforms": 2,
+        "routes": 2,
+        "calls": 70,
+        "passenger_records": 979,
+        "boarding": 505,
+        "alighting": 474
+      }
+    },
+    {
+      "station": "940GZZLUHSD",
+      "name": "Hammersmith (District and Piccadilly lines)",
+      "base_station_sha256": "f2592451911a008d04d8899dae738bb1657dcd652350fe9a1ef1e1db4780778f",
+      "routes": {
+        "path": "940GZZLUHSD/routes.json.gz",
+        "bytes": 22700,
+        "sha256": "1149de27b2d6ce1c5792d0aa2a1f88a45a55566aac3b5f115e10fc6bb7d4e1bc",
+        "decoded_sha256": "d23689391acd457d7326f6f9a409e20ebf5ab384589017b825159fc78c8448ce"
+      },
+      "passengers": {
+        "path": "940GZZLUHSD/passengers.json.gz",
+        "bytes": 524399,
+        "sha256": "b9eff5893811b90162491f4dc2ff7b59e996ac0b0ceceaa6f92f147bea8d8be5",
+        "decoded_sha256": "d8969b894d033487bf5c07e882bd024f2ae29718954ada79213e8f9b13110340"
+      },
+      "passenger_source": {
+        "path": "tour/passengers/940GZZLUHSD.json.gz",
+        "bytes": 319975,
+        "sha256": "ca7dcc7bc9b8d526e5a965a79dc0d612c05d742ff8bba5310b36b19771f2142e",
+        "decoded_sha256": "7168acec65092b4ab7528bddc2bd36c8c8c993e7dff94fc9eb85f172e01f0f38",
+        "source_blob": "968239acd7313cd7747ee9f29312747aa5da7f2a"
+      },
+      "counts": {
+        "platforms": 4,
+        "routes": 6,
+        "calls": 107,
+        "passenger_records": 2135,
+        "boarding": 1071,
+        "alighting": 1064
+      }
+    },
+    {
+      "station": "940GZZLUKNB",
+      "name": "Knightsbridge",
+      "base_station_sha256": "ec04e950cedc72c08673ab5bae61f559abb4dc2ed5ca010d6193c0faea254b85",
+      "routes": {
+        "path": "940GZZLUKNB/routes.json.gz",
+        "bytes": 10327,
+        "sha256": "52db3763e2ddcfcdb5a1801ffbaa85bb528668258c30422d1091c1952b1429e2",
+        "decoded_sha256": "71390f5aca394da4e03e3e04eae7f0a0b1790b5be44f4b5106bd28f0919e08f2"
+      },
+      "passengers": {
+        "path": "940GZZLUKNB/passengers.json.gz",
+        "bytes": 414825,
+        "sha256": "01caf643645ec7dc17f27bc5b17457ea164b7898c491424a56f96afc110cd0f7",
+        "decoded_sha256": "ae57cada3c130804b312936af0585b375e3683044c56e56d4ab012752860b3ce"
+      },
+      "passenger_source": {
+        "path": "tour/passengers/940GZZLUKNB.json.gz",
+        "bytes": 247079,
+        "sha256": "df8c27162a4b4aceceb656660cb2e801cdee22f656b7463142b5733b8bf7f4f9",
+        "decoded_sha256": "00d9e63929bdc044ed57d1e656c6a716ee841fc5fd70359218c55c44ee22d785",
+        "source_blob": "9887485eae528c9919c990e4752232ea227235c3"
+      },
+      "counts": {
+        "platforms": 2,
+        "routes": 2,
+        "calls": 70,
+        "passenger_records": 1721,
+        "boarding": 806,
+        "alighting": 915
+      }
+    },
+    {
+      "station": "940GZZLUSKS",
+      "name": "South Kensington",
+      "base_station_sha256": "10807eae81b051f49ec13ea030467381d267caf0026c8225deeb3f58edabe419",
+      "routes": {
+        "path": "940GZZLUSKS/routes.json.gz",
+        "bytes": 34170,
+        "sha256": "675d5d72cf062bb1474d2ec9b7ff47ddf281c8d3b05d79f566cb3d07e50fd75b",
+        "decoded_sha256": "a563b11f6310ce822ce613a995e2ccc0c3d2ff04cafab83b6a9c3b89b890ee11"
+      },
+      "passengers": {
+        "path": "940GZZLUSKS/passengers.json.gz",
+        "bytes": 540887,
+        "sha256": "a6e8c977edeb6137ba61bc01f15d24bc29660c2b5fe2acdfa2dd46354f3461b0",
+        "decoded_sha256": "06d3e5c69c5341b0a7c3260634b59a6e495592cfd2ba2405d0ed18db84977b0b"
+      },
+      "passenger_source": {
+        "path": "tour/passengers/940GZZLUSKS.json.gz",
+        "bytes": 462034,
+        "sha256": "c1f672675613ece88b23b5fd363409a61a39408fb1f337b9c968dde83c384209",
+        "decoded_sha256": "fcb2cd515ce6bce829e4b88a5fe1ed540f3d8a6489210955d75cd2d560df57a9",
+        "source_blob": "01043d3d8d77390abddcf6b0f520368a29d4c0a5"
+      },
+      "counts": {
+        "platforms": 4,
+        "routes": 10,
+        "calls": 153,
+        "passenger_records": 3337,
+        "boarding": 1756,
+        "alighting": 1581
+      }
+    },
+    {
+      "station": "940GZZLUTNG",
+      "name": "Turnham Green",
+      "base_station_sha256": "9fb94cb1202feb36b02ed6b43a3e6ce1b731f00d05995aa0b72b2aa2b1294e5d",
+      "routes": {
+        "path": "940GZZLUTNG/routes.json.gz",
+        "bytes": 18818,
+        "sha256": "2f2327522b369e108be89b8b7bc0e146fb895f0ea24b5ee3cd24902dfa1f78f2",
+        "decoded_sha256": "ab9a899c9c348ed4330a4bca889ef99a76ff4d6a52e7bc142f5de4df5fc61de6"
+      },
+      "passengers": {
+        "path": "940GZZLUTNG/passengers.json.gz",
+        "bytes": 194058,
+        "sha256": "d56a920641567953bef1a6824cab6bb9d4d48c203eeb426ee728a67985c99662",
+        "decoded_sha256": "e5a7684e3e43d8ed498116a076f0bee2b7ce747a66d046da81e530a266e96f61"
+      },
+      "passenger_source": {
+        "path": "tour/passengers/940GZZLUTNG.json.gz",
+        "bytes": 189447,
+        "sha256": "5c7f0fa950da9dabc6d9a04dd07dbfc3e1a8a4f2322e9af4e194445fee66927c",
+        "decoded_sha256": "3e9a8c160280b89cf807d20685a2f083af6db462d63b4c2fc0635a2df31d8ce2",
+        "source_blob": "529c32aea51b1f80af2a6d7fd3f7085916b4b46b"
+      },
+      "counts": {
+        "platforms": 4,
+        "routes": 6,
+        "calls": 107,
+        "passenger_records": 1249,
+        "boarding": 597,
+        "alighting": 652
+      }
+    }
+  ],
+  "totals": {
+    "stations": 8,
+    "passenger_stations": 6,
+    "trip_ids": 171,
+    "patterns": 12,
+    "platforms": 31,
+    "routes": 52,
+    "calls": 920,
+    "passenger_records": 12870,
+    "boarding": 6497,
+    "alighting": 6373
+  }
+}
