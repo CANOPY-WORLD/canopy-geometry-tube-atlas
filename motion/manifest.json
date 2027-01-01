@@ -65,13 +65,26 @@
         "sha256": "1db5b3fa949d48716f64a3577786f207e5c3c9329847eb503eedba015f0203b4",
         "decoded_sha256": "a4bf7213a4c9aee88fe0b2583f57fb57c65f5fa66470122bbc532dfde8f69ad9"
       },
+      "passengers": {
+        "path": "940GZZLUBSC/passengers.json.gz",
+        "bytes": 160216,
+        "sha256": "71b502f5497fb876317c9a7571c031b941b749820205991a8693a7608c176260",
+        "decoded_sha256": "9b660a55123e2fd2db4ea9a9c13909ec91480b98f3cf60fed86b291e7579a039"
+      },
+      "passenger_source": {
+        "path": "tour/passengers/940GZZLUBSC.json.gz",
+        "bytes": 191374,
+        "sha256": "7848cd1a9cdbbf8ada1e7d55b9b3ec59550e60f95492baab67c1e54499877f44",
+        "decoded_sha256": "5edcc3447193c391054fd43d5bed47291d67d6772d02622a151cefd82b1c9d78",
+        "source_blob": "9732e5e40cc0b6493342915415ccd6b771e3b82f"
+      },
       "counts": {
         "platforms": 4,
         "routes": 6,
         "calls": 107,
-        "passenger_records": 0,
-        "boarding": 0,
-        "alighting": 0
+        "passenger_records": 1258,
+        "boarding": 596,
+        "alighting": 662
       }
     },
     {
@@ -116,13 +129,26 @@
         "sha256": "f3fb53463d73bc939e76fb955fbbd958a505eee465eb95d1378cd6ce2630bb50",
         "decoded_sha256": "41e10f1280eaedb334dbadf53cbf9dc8845fdae218dbc5b7915d1716c9e601bd"
       },
+      "passengers": {
+        "path": "940GZZLUGTR/passengers.json.gz",
+        "bytes": 201281,
+        "sha256": "1a700092b616cc78d0226e4a61f291c3b18ce1a1dc44b52b93acb8de38bebe2a",
+        "decoded_sha256": "437001c9b106bb1f026fd9cc79e50be43a2c649996713cffc083ac5fd88df1dc"
+      },
+      "passenger_source": {
+        "path": "tour/passengers/940GZZLUGTR.json.gz",
+        "bytes": 202295,
+        "sha256": "1f617625ef3ea8cb64dda8bc0fe97cb7a5c5c09781331a37ed0db92e3c0b37ca",
+        "decoded_sha256": "59affdb61196dd5d33ba83c58826ce8aab1a60a45d46f0bc0c85422cda690861",
+        "source_blob": "26f52a206bc715fec278ad5aed4f7ef36583f536"
+      },
       "counts": {
         "platforms": 5,
         "routes": 10,
         "calls": 153,
-        "passenger_records": 0,
-        "boarding": 0,
-        "alighting": 0
+        "passenger_records": 2288,
+        "boarding": 1279,
+        "alighting": 1009
       }
     },
     {
@@ -233,9 +259,9 @@
       },
       "passengers": {
         "path": "940GZZLUSKS/passengers.json.gz",
-        "bytes": 540887,
-        "sha256": "a6e8c977edeb6137ba61bc01f15d24bc29660c2b5fe2acdfa2dd46354f3461b0",
-        "decoded_sha256": "06d3e5c69c5341b0a7c3260634b59a6e495592cfd2ba2405d0ed18db84977b0b"
+        "bytes": 554093,
+        "sha256": "faa63475665e0513df850d02c58489f7183913a458e8a160237e7c7e4aaac6bb",
+        "decoded_sha256": "6b5f0129bee9b167077ae09961646b7371ae52f45b1cb9f61696852d64b5e324"
       },
       "passenger_source": {
         "path": "tour/passengers/940GZZLUSKS.json.gz",
@@ -288,14 +314,14 @@
   ],
   "totals": {
     "stations": 8,
-    "passenger_stations": 6,
+    "passenger_stations": 8,
     "trip_ids": 171,
     "patterns": 12,
     "platforms": 31,
     "routes": 52,
     "calls": 920,
-    "passenger_records": 12870,
-    "boarding": 6497,
-    "alighting": 6373
+    "passenger_records": 16416,
+    "boarding": 8372,
+    "alighting": 8044
   }
 }
